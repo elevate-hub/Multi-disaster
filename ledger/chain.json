@@ -1,0 +1,4070 @@
+{
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": 1788012263.910466,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "tx": {
+        "type": "GENESIS",
+        "note": "National Disaster Relief Treasury initialized",
+        "treasury": 50000000
+      },
+      "hash": "a3afca3cd70a1feec4a677a1adbda48a0a370588d712201fee0484c6a0d1244f"
+    },
+    {
+      "index": 1,
+      "timestamp": 1788012275.5046384,
+      "prev_hash": "a3afca3cd70a1feec4a677a1adbda48a0a370588d712201fee0484c6a0d1244f",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xbdc73f6e613848dc81d8d46a",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.7,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 46000000.0,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "56f5562deb74a872366c273fa1a2a09ae3210efe2fbfc35759c320545ee6d9c7"
+    },
+    {
+      "index": 2,
+      "timestamp": 1788012286.5083885,
+      "prev_hash": "56f5562deb74a872366c273fa1a2a09ae3210efe2fbfc35759c320545ee6d9c7",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x83ae750374af490aaa8ecc83",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "670c9e6abf2e004ddd5350dc6e14af7e3e1fd3612e809472117345f2277e5244"
+    },
+    {
+      "index": 3,
+      "timestamp": 1788012297.511826,
+      "prev_hash": "670c9e6abf2e004ddd5350dc6e14af7e3e1fd3612e809472117345f2277e5244",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xd1f73ed2ce5f426192fcaa72",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 42000000.0,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "a2e02e447c61df3b575867f16b3bc1e29c17a5a8fe1a506f52a17439a2240a3e"
+    },
+    {
+      "index": 4,
+      "timestamp": 1788012307.0900033,
+      "prev_hash": "a2e02e447c61df3b575867f16b3bc1e29c17a5a8fe1a506f52a17439a2240a3e",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xfd8397aa814845349136c999",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 38000000.0,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "07f929a41b0694634be0ee458f7e37d0abdef16269c10157d7772de373ffa8b1"
+    },
+    {
+      "index": 5,
+      "timestamp": 1788012308.5146177,
+      "prev_hash": "07f929a41b0694634be0ee458f7e37d0abdef16269c10157d7772de373ffa8b1",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x9e49c8ffc8ba4c8791b42bd3",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 2039232.0,
+        "treasury_after": 35960768.0,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "157ab316b63b9470dbb68529fee94d2060ca9968366c497380a6c5f3df99e173"
+    },
+    {
+      "index": 6,
+      "timestamp": 1788012319.5177803,
+      "prev_hash": "157ab316b63b9470dbb68529fee94d2060ca9968366c497380a6c5f3df99e173",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x915a53aa76994888b463c364",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 2543145.51,
+        "treasury_after": 33417622.49,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "17139410177a94959f4c90daf6c6cdc6eefeac4dbcbfbc342c2b4ec4e9b1a6c1"
+    },
+    {
+      "index": 7,
+      "timestamp": 1788012330.5218077,
+      "prev_hash": "17139410177a94959f4c90daf6c6cdc6eefeac4dbcbfbc342c2b4ec4e9b1a6c1",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x404f94d34f2f437d81725c8f",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 29417622.49,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "fb86d7c89436f706e5f3a4ecc7437979dcce0888fdd8457f3fe7e9b6891c9378"
+    },
+    {
+      "index": 8,
+      "timestamp": 1788012341.5253842,
+      "prev_hash": "fb86d7c89436f706e5f3a4ecc7437979dcce0888fdd8457f3fe7e9b6891c9378",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x83972f8ef7724c83bca665f7",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "amount": 1890729.43,
+        "treasury_after": 27526893.06,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "d178a6441152c73d8609d60b9d843029cd28444f9ee7964765fab8895f507b9f"
+    },
+    {
+      "index": 9,
+      "timestamp": 1788012352.3562374,
+      "prev_hash": "d178a6441152c73d8609d60b9d843029cd28444f9ee7964765fab8895f507b9f",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x6aebf5563dca48b1ae715da7",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.8,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 23526893.06,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "e7367adc7001113c4af89b63f1194481ce87226a6ffc7473f25fcdfce4fb7e2c"
+    },
+    {
+      "index": 10,
+      "timestamp": 1788012352.5293086,
+      "prev_hash": "e7367adc7001113c4af89b63f1194481ce87226a6ffc7473f25fcdfce4fb7e2c",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x957652860e60492f926e1fa8",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "amount": 1644247.5,
+        "treasury_after": 21882645.56,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "0b9bf1fbd938a5f599a40c25b53c631f849c73d7f56deb8abdd09e3626df901f"
+    },
+    {
+      "index": 11,
+      "timestamp": 1788012363.532581,
+      "prev_hash": "0b9bf1fbd938a5f599a40c25b53c631f849c73d7f56deb8abdd09e3626df901f",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xb89c64f92c4545a5b250184d",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "amount": 4000000.0,
+        "treasury_after": 17882645.56,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "08e6b3efbddbf61fab1275adc8e4f39cdf9877e641d0814de89512f311fd0422"
+    },
+    {
+      "index": 12,
+      "timestamp": 1788012586.015527,
+      "prev_hash": "08e6b3efbddbf61fab1275adc8e4f39cdf9877e641d0814de89512f311fd0422",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x73cc141ab4ff47c68edd82f4",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 3301923.21,
+        "treasury_after": 14580722.35,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "780a22b9ab2d18944e7234ea3b5fbd687fd4dd64948d8397e0d21b8ce20f223d"
+    },
+    {
+      "index": 13,
+      "timestamp": 1788012597.0225182,
+      "prev_hash": "780a22b9ab2d18944e7234ea3b5fbd687fd4dd64948d8397e0d21b8ce20f223d",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xfa594a32422f4e2d8c941e06",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.4,
+        "risk_category": "SEVERE",
+        "amount": 3130539.41,
+        "treasury_after": 11450182.94,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "edae68ac5873238edaf307f10d75658d0e10fee54e59d771e086828762c46085"
+    },
+    {
+      "index": 14,
+      "timestamp": 1788012608.0258257,
+      "prev_hash": "edae68ac5873238edaf307f10d75658d0e10fee54e59d771e086828762c46085",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xcd9ab1f7f1954c748168b325",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 614462.62,
+        "treasury_after": 10835720.32,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "ea6f46f79c88ad3258955f25f32d5c19e4a1ca0e29000c70551531b3d42a9298"
+    },
+    {
+      "index": 15,
+      "timestamp": 1788012619.029798,
+      "prev_hash": "ea6f46f79c88ad3258955f25f32d5c19e4a1ca0e29000c70551531b3d42a9298",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x3cbd319303d84994824f9894",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 766302.14,
+        "treasury_after": 10069418.18,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "626393c98db2885971a356df133a6d3817d1ca3751e6d239c1465e67f33dd242"
+    },
+    {
+      "index": 16,
+      "timestamp": 1788012630.0339267,
+      "prev_hash": "626393c98db2885971a356df133a6d3817d1ca3751e6d239c1465e67f33dd242",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xd32cc605657d4b89904cee42",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 1859257.65,
+        "treasury_after": 8210160.53,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "b39f9d310bbea10a64266b83dbc846ec9317894d84dc58ab7e970d188429ff8c"
+    },
+    {
+      "index": 17,
+      "timestamp": 1788012641.0381172,
+      "prev_hash": "b39f9d310bbea10a64266b83dbc846ec9317894d84dc58ab7e970d188429ff8c",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x4c29bd669d1b493eb3885048",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "amount": 1540784.41,
+        "treasury_after": 6669376.12,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "647308913fdb6561d229cc73e71c41bf3908be4d16fe5475c3d5a80f24c01092"
+    },
+    {
+      "index": 18,
+      "timestamp": 1788012652.0422547,
+      "prev_hash": "647308913fdb6561d229cc73e71c41bf3908be4d16fe5475c3d5a80f24c01092",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xacc7bd5478b346f7a1b54950",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "amount": 1439144.66,
+        "treasury_after": 5230231.46,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "43752d95f7e51fcc14b70b097fbb1a126c07364cf74ec683ee78bef273531161"
+    },
+    {
+      "index": 19,
+      "timestamp": 1788012663.046985,
+      "prev_hash": "43752d95f7e51fcc14b70b097fbb1a126c07364cf74ec683ee78bef273531161",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x91078a8065ef4e16b4a6fba5",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "amount": 1108265.13,
+        "treasury_after": 4121966.33,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "413ce508cfe24a19fb9fbf23a9e74f3356d4dc2142a32a05259a78665ff58a4b"
+    },
+    {
+      "index": 20,
+      "timestamp": 1788012674.052602,
+      "prev_hash": "413ce508cfe24a19fb9fbf23a9e74f3356d4dc2142a32a05259a78665ff58a4b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x95846cd0775f4a4f97bc2be1",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "624f991b3e19c75bc484ad3a7df5f51fa2d7440184e2ff5ec0c82ef2709efa0d"
+    },
+    {
+      "index": 21,
+      "timestamp": 1788012685.0572765,
+      "prev_hash": "624f991b3e19c75bc484ad3a7df5f51fa2d7440184e2ff5ec0c82ef2709efa0d",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xe7a7bdf2ac4f4f6da2c6296e",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "amount": 889454.38,
+        "treasury_after": 3232511.95,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "cebc41db33d8053a70894a9d71b003911be268ab3018ed9ca247e1f3fc372ab7"
+    },
+    {
+      "index": 22,
+      "timestamp": 1788012696.0631564,
+      "prev_hash": "cebc41db33d8053a70894a9d71b003911be268ab3018ed9ca247e1f3fc372ab7",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x71e4914095f64a349eb1a930",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 173469.52,
+        "treasury_after": 3059042.43,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "a47724cb57dc029e6d7a7b0257ddf8d92b7e37543353c02532257266d00dc5e6"
+    },
+    {
+      "index": 23,
+      "timestamp": 1788012707.0708551,
+      "prev_hash": "a47724cb57dc029e6d7a7b0257ddf8d92b7e37543353c02532257266d00dc5e6",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x0fa9222dceaf43ff85d1dfb8",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 216335.48,
+        "treasury_after": 2842706.95,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "8b916bdb4266a7328e17254ce090861ba59f0463b6c30b3fdd8b36fd7619dfa8"
+    },
+    {
+      "index": 24,
+      "timestamp": 1788012718.07584,
+      "prev_hash": "8b916bdb4266a7328e17254ce090861ba59f0463b6c30b3fdd8b36fd7619dfa8",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x3f8ff93679a4436e80806962",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 524888.78,
+        "treasury_after": 2317818.17,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "a4a4c5ba859df7db042e0775eab370c68bf8e2c6d4fc7e3c8e2de7b66c423ccb"
+    },
+    {
+      "index": 25,
+      "timestamp": 1788012729.0812833,
+      "prev_hash": "a4a4c5ba859df7db042e0775eab370c68bf8e2c6d4fc7e3c8e2de7b66c423ccb",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xd19f72640b7b4075a823ce5a",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 65.7,
+        "risk_category": "HIGH",
+        "amount": 158371.88,
+        "treasury_after": 2159446.29,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "a2719cdd95b7abfa3d061cf37226fa873722d4ed703af18aab9c9e88fd0c3262"
+    },
+    {
+      "index": 26,
+      "timestamp": 1788012740.088091,
+      "prev_hash": "a2719cdd95b7abfa3d061cf37226fa873722d4ed703af18aab9c9e88fd0c3262",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xabad6c2b348d4f398fce483c",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d7b89c1e06dc8ae02bde2c1c28336da5c7ad2614076a93bf60f5d46ec2d1275d"
+    },
+    {
+      "index": 27,
+      "timestamp": 1788012751.0933459,
+      "prev_hash": "d7b89c1e06dc8ae02bde2c1c28336da5c7ad2614076a93bf60f5d46ec2d1275d",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xe3b5a03a9a32408eb10d5ba7",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.7,
+        "risk_category": "SEVERE",
+        "amount": 465041.08,
+        "treasury_after": 1694405.21,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "edea4bf6814caabbe1ba9c8025bc889e1d885313fcec2d0bc5f651f15ad46506"
+    },
+    {
+      "index": 28,
+      "timestamp": 1788012762.1016026,
+      "prev_hash": "edea4bf6814caabbe1ba9c8025bc889e1d885313fcec2d0bc5f651f15ad46506",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2ba5a61eff9e42de841eae57",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7966ecfb7909f661b00bfb723284a242e616d5695d15b7af65a8b7910da12d53"
+    },
+    {
+      "index": 29,
+      "timestamp": 1788012773.10634,
+      "prev_hash": "7966ecfb7909f661b00bfb723284a242e616d5695d15b7af65a8b7910da12d53",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xaa82f76c7c9e4b6d8769be1a",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "amount": 365991.53,
+        "treasury_after": 1328413.68,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "af8dd0dd9a4e3e7cf4e482b340f5c6ff8909a6fdc477bfd2f66960909b2430ea"
+    },
+    {
+      "index": 30,
+      "timestamp": 1788012784.1119204,
+      "prev_hash": "af8dd0dd9a4e3e7cf4e482b340f5c6ff8909a6fdc477bfd2f66960909b2430ea",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x0b8a8c2bbadb4c6780f6b750",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 1253413.68,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "dced4dece621877d1e5fb0127ad71f2b4b25ae6312579b837d6fadd2948d8eeb"
+    },
+    {
+      "index": 31,
+      "timestamp": 1788012795.1172273,
+      "prev_hash": "dced4dece621877d1e5fb0127ad71f2b4b25ae6312579b837d6fadd2948d8eeb",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xf63483b8d03f42ebb54a5ece",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 88641.42,
+        "treasury_after": 1164772.26,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "b5db4ee687b38a305fb3412f8ef0462733c7540f2835a41a3acc366c847a1f79"
+    },
+    {
+      "index": 32,
+      "timestamp": 1788012806.1245067,
+      "prev_hash": "b5db4ee687b38a305fb3412f8ef0462733c7540f2835a41a3acc366c847a1f79",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x051457707a20488fb4ca5629",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 215068.21,
+        "treasury_after": 949704.05,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "5c334ab9cfd6fbdc56eb986c4e7bd9daf19264364fe93079d200e5cfff640c5c"
+    },
+    {
+      "index": 33,
+      "timestamp": 1788012817.1304076,
+      "prev_hash": "5c334ab9cfd6fbdc56eb986c4e7bd9daf19264364fe93079d200e5cfff640c5c",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x3460c9c0804f4eb08e2b2097",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 874704.05,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "cb3c06b1a9648a7db8e707b3d0cb3c8a5421b76d16c7378f4515d90e3aa20324"
+    },
+    {
+      "index": 34,
+      "timestamp": 1788012828.1371493,
+      "prev_hash": "cb3c06b1a9648a7db8e707b3d0cb3c8a5421b76d16c7378f4515d90e3aa20324",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xb1bc7cd5d1134947b2c43bf1",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 799704.05,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "9007ce69e23f368ccd220b8c2116fe7b82274445a2588017bc72b22f8d843bfa"
+    },
+    {
+      "index": 35,
+      "timestamp": 1788012839.1428497,
+      "prev_hash": "9007ce69e23f368ccd220b8c2116fe7b82274445a2588017bc72b22f8d843bfa",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x17c710494b9945a28369c152",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "amount": 172563.34,
+        "treasury_after": 627140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "36dcc5921e28e758be3587015707f57df1de6e6cc9720bdbcf7ca885a4c6881a"
+    },
+    {
+      "index": 36,
+      "timestamp": 1788012850.1482873,
+      "prev_hash": "36dcc5921e28e758be3587015707f57df1de6e6cc9720bdbcf7ca885a4c6881a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x73d3cd3d2207483e8e4fd863",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5d835f362f499df801e98ecc618c9dc14e05c1feaad483c606d1d0b472216c47"
+    },
+    {
+      "index": 37,
+      "timestamp": 1788012861.1549237,
+      "prev_hash": "5d835f362f499df801e98ecc618c9dc14e05c1feaad483c606d1d0b472216c47",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x91fd1feee53d400390ee0647",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 552140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "18e0c118c8792f616a947385a57854bfb49a51b21d21624de67c983fcfb3180c"
+    },
+    {
+      "index": 38,
+      "timestamp": 1788012872.1611161,
+      "prev_hash": "18e0c118c8792f616a947385a57854bfb49a51b21d21624de67c983fcfb3180c",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x65426313a7f045deb952b9b0",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 477140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "08da76cf70a2846739946411ea0d05ff27edbcf8c70df235da202d10815051c2"
+    },
+    {
+      "index": 39,
+      "timestamp": 1788012883.1684427,
+      "prev_hash": "08da76cf70a2846739946411ea0d05ff27edbcf8c70df235da202d10815051c2",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xdcb10f59534b4acd898830f2",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 402140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "fe9f5f0cbad0f54b86d7990d9781797fb616d9ad8e3269c93f3b5071d60e5ddc"
+    },
+    {
+      "index": 40,
+      "timestamp": 1788012894.1750185,
+      "prev_hash": "fe9f5f0cbad0f54b86d7990d9781797fb616d9ad8e3269c93f3b5071d60e5ddc",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4f38dbeb36214283a1a64e12",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "85b710118f54fe8173734638ddb5cbb4477ace36b825d0ebe9e2d81f9166c8ee"
+    },
+    {
+      "index": 41,
+      "timestamp": 1788012905.1834874,
+      "prev_hash": "85b710118f54fe8173734638ddb5cbb4477ace36b825d0ebe9e2d81f9166c8ee",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x909802d545fe4b75a9764c5d",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "amount": 75000.0,
+        "treasury_after": 327140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "300e4e7242c6800f42e112cb1d63b0fc4388f66be09e7db5492718ff704ade53"
+    },
+    {
+      "index": 42,
+      "timestamp": 1788012916.1913922,
+      "prev_hash": "300e4e7242c6800f42e112cb1d63b0fc4388f66be09e7db5492718ff704ade53",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xfbfa348b999744198af4d5d5",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "amount": 75000.0,
+        "treasury_after": 252140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "262c4d339d97c5b3fed851eb20d11f42fd340d4c806abcc829dbd368177b8f48"
+    },
+    {
+      "index": 43,
+      "timestamp": 1788012927.1975818,
+      "prev_hash": "262c4d339d97c5b3fed851eb20d11f42fd340d4c806abcc829dbd368177b8f48",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdfd38adb28734c2a8a0a3da2",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d14e3fe3f8f0f06ae5f92e9772d0a1050e36791a366c6549cee9b958e9f48e23"
+    },
+    {
+      "index": 44,
+      "timestamp": 1788012938.2042603,
+      "prev_hash": "d14e3fe3f8f0f06ae5f92e9772d0a1050e36791a366c6549cee9b958e9f48e23",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0xe57cdf932bbb4e049941f99d",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "amount": 75000.0,
+        "treasury_after": 177140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "93f94e70425041f69d888c73a9d1642deb5a4ddd53c0d66231e7985834417fb0"
+    },
+    {
+      "index": 45,
+      "timestamp": 1788012949.223375,
+      "prev_hash": "93f94e70425041f69d888c73a9d1642deb5a4ddd53c0d66231e7985834417fb0",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x8a780e1893bf431dbac7cecb",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "amount": 75000.0,
+        "treasury_after": 102140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "021c1af47cef9b2e21b70492852b4c471f8690386f127dce4a595224e0a897b6"
+    },
+    {
+      "index": 46,
+      "timestamp": 1788012960.2312844,
+      "prev_hash": "021c1af47cef9b2e21b70492852b4c471f8690386f127dce4a595224e0a897b6",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x7afcd74891714912be2f1d82",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "amount": 75000.0,
+        "treasury_after": 27140.71,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "63d1e46e5ce80bcc9e0916ba35fb02d514524fddce362eb7c6df89e743015d3d"
+    },
+    {
+      "index": 47,
+      "timestamp": 1788013797.5708978,
+      "prev_hash": "63d1e46e5ce80bcc9e0916ba35fb02d514524fddce362eb7c6df89e743015d3d",
+      "tx": {
+        "type": "DISBURSE",
+        "assessment_id": "0x15620bddbd5d43f5b3e4d888",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "amount": 27140.71,
+        "treasury_after": 0.0,
+        "contract": "ReliefFund.executeDisbursal"
+      },
+      "hash": "a80b69858ee0990c7f5ac126e4acf2551c7dc5c862be298d92e980a7246162ff"
+    },
+    {
+      "index": 48,
+      "timestamp": 1788013808.6443262,
+      "prev_hash": "a80b69858ee0990c7f5ac126e4acf2551c7dc5c862be298d92e980a7246162ff",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x7ae1b2e1a38040fd9b134bcd",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "73938c05fdd90beb9c2605d4ab3dbc3fd24c883db609f9cef001404d77773849"
+    },
+    {
+      "index": 49,
+      "timestamp": 1788013819.6533737,
+      "prev_hash": "73938c05fdd90beb9c2605d4ab3dbc3fd24c883db609f9cef001404d77773849",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x984e04bb822a4ed09c74fb0a",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 60.3,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "cd20322736ae3dd7ca681dbd864e55193039a70853baf6d1165b59bf0ccb6911"
+    },
+    {
+      "index": 50,
+      "timestamp": 1788013830.663242,
+      "prev_hash": "cd20322736ae3dd7ca681dbd864e55193039a70853baf6d1165b59bf0ccb6911",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0c70962738214dfaa77278b8",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5fcd46bedc67fdc4cf2854d85c66046cca83a1ac73afe4aff15ea2ff26a2d1d5"
+    },
+    {
+      "index": 51,
+      "timestamp": 1788013841.670638,
+      "prev_hash": "5fcd46bedc67fdc4cf2854d85c66046cca83a1ac73afe4aff15ea2ff26a2d1d5",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0d144c3a5d464dceba466dba",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "1b51ec16af117e8a31a259ded1908af3ca6f36864f685f25112ca18635869b54"
+    },
+    {
+      "index": 52,
+      "timestamp": 1788013852.6793144,
+      "prev_hash": "1b51ec16af117e8a31a259ded1908af3ca6f36864f685f25112ca18635869b54",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x613cea149cb04f64b3649ebc",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c7209f71b4bd68c0d11e5bc08b62fd717082a9007f7920d63cec00339b62a90b"
+    },
+    {
+      "index": 53,
+      "timestamp": 1788013863.6866875,
+      "prev_hash": "c7209f71b4bd68c0d11e5bc08b62fd717082a9007f7920d63cec00339b62a90b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb133716318ba486981606658",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3689926431a590e593b184619c93e838147db8f67df28e4641cf9c600250f976"
+    },
+    {
+      "index": 54,
+      "timestamp": 1788013874.6952417,
+      "prev_hash": "3689926431a590e593b184619c93e838147db8f67df28e4641cf9c600250f976",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0b0a726ed775467abbee3fef",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a2e3e86b2700bdfc2e289cc4dec76fe8d552795dd0691d5b893baf44e39369a4"
+    },
+    {
+      "index": 55,
+      "timestamp": 1788013885.7027502,
+      "prev_hash": "a2e3e86b2700bdfc2e289cc4dec76fe8d552795dd0691d5b893baf44e39369a4",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc110076c0e264568a6b56c92",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "baeb7add4d198a024169b415dc3e2b88da4d0394fcdfdcc1310597379b18876c"
+    },
+    {
+      "index": 56,
+      "timestamp": 1788013896.7121983,
+      "prev_hash": "baeb7add4d198a024169b415dc3e2b88da4d0394fcdfdcc1310597379b18876c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x6bcdd067be784a7783720388",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4269cf1e3d6d4cff3098a07af083ab63413274b330f7cddf46c1f7570846f1c1"
+    },
+    {
+      "index": 57,
+      "timestamp": 1788013907.7197757,
+      "prev_hash": "4269cf1e3d6d4cff3098a07af083ab63413274b330f7cddf46c1f7570846f1c1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1564597a48164b0aa5548e57",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 71.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3ff5727cf54e85882e7c49a167429e45baa1cbbd2eab6e6ecc11206008d0d781"
+    },
+    {
+      "index": 58,
+      "timestamp": 1788013918.7277927,
+      "prev_hash": "3ff5727cf54e85882e7c49a167429e45baa1cbbd2eab6e6ecc11206008d0d781",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x87926bc3d0b140efa3dec48d",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "34b5266bd4b7d2bc00f48c994626317260460765aad0bb2e765e8f92357e7954"
+    },
+    {
+      "index": 59,
+      "timestamp": 1788013929.7366686,
+      "prev_hash": "34b5266bd4b7d2bc00f48c994626317260460765aad0bb2e765e8f92357e7954",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x03a5d7211fa04dc5b13966f0",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c0c8ef4b7d9c363fe4be44a73ed62b3aab236d80f79ee6f7f17e891bcbcd8a7f"
+    },
+    {
+      "index": 60,
+      "timestamp": 1788013940.7442653,
+      "prev_hash": "c0c8ef4b7d9c363fe4be44a73ed62b3aab236d80f79ee6f7f17e891bcbcd8a7f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x002fd15532a14d8ea58a6cb1",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5663061f0c5e1b119820e366ff7d3dd16d6b98635052a68238cf065d3f8d4b6e"
+    },
+    {
+      "index": 61,
+      "timestamp": 1788013951.7557561,
+      "prev_hash": "5663061f0c5e1b119820e366ff7d3dd16d6b98635052a68238cf065d3f8d4b6e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfa695bc2c71d4a249e8beaae",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "519ba4e086c3468f610187455843e3be62fff71be8d6739bfbc62349fbf8be34"
+    },
+    {
+      "index": 62,
+      "timestamp": 1788013962.7758977,
+      "prev_hash": "519ba4e086c3468f610187455843e3be62fff71be8d6739bfbc62349fbf8be34",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xd763db44f8ba47068c65f2f3",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7bf2bf1af5fe982e1d10e2d76ee5623b002c8b09bc57a8d480e73ca9721542bf"
+    },
+    {
+      "index": 63,
+      "timestamp": 1788013973.7836947,
+      "prev_hash": "7bf2bf1af5fe982e1d10e2d76ee5623b002c8b09bc57a8d480e73ca9721542bf",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x90ee3fe0489d46ccbb29f0e7",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6e6ac0ef8c60d0e28a7a65ee81c055f7df317cbed1051028adcf3c83b13eaeb1"
+    },
+    {
+      "index": 64,
+      "timestamp": 1788013984.7915914,
+      "prev_hash": "6e6ac0ef8c60d0e28a7a65ee81c055f7df317cbed1051028adcf3c83b13eaeb1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x40078996e4aa4718aa684094",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "54df60b3033f15c5adb3754c8bc486b47e5654d5887e4192d3d396f426f53a12"
+    },
+    {
+      "index": 65,
+      "timestamp": 1788013995.8024874,
+      "prev_hash": "54df60b3033f15c5adb3754c8bc486b47e5654d5887e4192d3d396f426f53a12",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xaa476dc89dbc48f6acb0fe1b",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 81.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b36958b3515d6e8a60d216f7933709bdedc71fb99131c37746a1cc1a7b583c5f"
+    },
+    {
+      "index": 66,
+      "timestamp": 1788014006.8240354,
+      "prev_hash": "b36958b3515d6e8a60d216f7933709bdedc71fb99131c37746a1cc1a7b583c5f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x7fb1ee3f8b0c4accbba801ea",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "13eae4f021f3dbfa7fb209e41b92371103e1b320d05d97ba34d5b8148e74f1a7"
+    },
+    {
+      "index": 67,
+      "timestamp": 1788014017.8325074,
+      "prev_hash": "13eae4f021f3dbfa7fb209e41b92371103e1b320d05d97ba34d5b8148e74f1a7",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x50bb74e5cf544e55afeff3bf",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c493de3ab4a11923b25b154659d7fb44e7a6e95efb9e2a73e5a9ece3dd7f2eb8"
+    },
+    {
+      "index": 68,
+      "timestamp": 1788014028.8386865,
+      "prev_hash": "c493de3ab4a11923b25b154659d7fb44e7a6e95efb9e2a73e5a9ece3dd7f2eb8",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x308d6bd557e64379ae31165d",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "95b8ee31dfc90c49897f49a5fb0c1fd1a639e6612cdf8cfcd134a712c4626431"
+    },
+    {
+      "index": 69,
+      "timestamp": 1788014039.847456,
+      "prev_hash": "95b8ee31dfc90c49897f49a5fb0c1fd1a639e6612cdf8cfcd134a712c4626431",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x29ffe572cd8a482d820e7c44",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 96.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d97534d0dc908a2b747860f3115f09f1c4a65da0a402c48cdf2935ceab169bb3"
+    },
+    {
+      "index": 70,
+      "timestamp": 1788014050.8557339,
+      "prev_hash": "d97534d0dc908a2b747860f3115f09f1c4a65da0a402c48cdf2935ceab169bb3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfeba071e13c1469ca1e18fe7",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ab14f0b82904bb3023e7ce72157400ef23fe51c6bf7f9d106f9678284223517d"
+    },
+    {
+      "index": 71,
+      "timestamp": 1788014061.8647177,
+      "prev_hash": "ab14f0b82904bb3023e7ce72157400ef23fe51c6bf7f9d106f9678284223517d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x7b25896a7e4347548a863a18",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "534b4ff6f81dcf14dff806424e38dfcac4366204a0d812ee8cf1e35ad3636d10"
+    },
+    {
+      "index": 72,
+      "timestamp": 1788014072.8718472,
+      "prev_hash": "534b4ff6f81dcf14dff806424e38dfcac4366204a0d812ee8cf1e35ad3636d10",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3ec9324547994379a974d374",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6e57a396d79e7af37370239e9bdd33bd4607f86a2bf18d596f653f2ae299d22f"
+    },
+    {
+      "index": 73,
+      "timestamp": 1788014083.8811045,
+      "prev_hash": "6e57a396d79e7af37370239e9bdd33bd4607f86a2bf18d596f653f2ae299d22f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdc59a1638b0d41829b3cdf6c",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b5cdb6f085b677f4e7a064b150abb745a1f4c325318b02b1090c3468c38e9fc0"
+    },
+    {
+      "index": 74,
+      "timestamp": 1788014094.889931,
+      "prev_hash": "b5cdb6f085b677f4e7a064b150abb745a1f4c325318b02b1090c3468c38e9fc0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0325d72898054f358e54d91e",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7a1205ebad5c31c8a788de3c06e041c9f924ca459b87385a95ca2aea3fc8acd9"
+    },
+    {
+      "index": 75,
+      "timestamp": 1788014105.8995008,
+      "prev_hash": "7a1205ebad5c31c8a788de3c06e041c9f924ca459b87385a95ca2aea3fc8acd9",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb82b1c43a0bf4c809a9210ca",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "739d5bd16f11e34e59c6e5a52a3d7bf76f7fc939792f13d16ff95feb7b973128"
+    },
+    {
+      "index": 76,
+      "timestamp": 1788014116.908716,
+      "prev_hash": "739d5bd16f11e34e59c6e5a52a3d7bf76f7fc939792f13d16ff95feb7b973128",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x55602596a4ac43e2a0ced10c",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "830a09e2e6997f50659388d36dcbae4398dd8c74880dd8bdc1a67ba462ad699b"
+    },
+    {
+      "index": 77,
+      "timestamp": 1788014127.9171276,
+      "prev_hash": "830a09e2e6997f50659388d36dcbae4398dd8c74880dd8bdc1a67ba462ad699b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf76390d14df743fcb84ff4b8",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.4,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "aee40256da2da76adcf60553afbba65058ace695c6d8cdb69b03ae2ec50dbdd9"
+    },
+    {
+      "index": 78,
+      "timestamp": 1788014138.928835,
+      "prev_hash": "aee40256da2da76adcf60553afbba65058ace695c6d8cdb69b03ae2ec50dbdd9",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x48a7f3ea011d4700bc3caa7c",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "cd3018798b2bd99f2b1eb8dd5adddbb551ace1d8b06c0641ba16174245c44273"
+    },
+    {
+      "index": 79,
+      "timestamp": 1788014149.9371345,
+      "prev_hash": "cd3018798b2bd99f2b1eb8dd5adddbb551ace1d8b06c0641ba16174245c44273",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb0d3cf538a294a8687fe264c",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b1d0862d34ffa6a7417c4159c2c9c4149683087985d93e592f45c211c0b364f1"
+    },
+    {
+      "index": 80,
+      "timestamp": 1788014160.9476533,
+      "prev_hash": "b1d0862d34ffa6a7417c4159c2c9c4149683087985d93e592f45c211c0b364f1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x959b60de206a4584b7bfa69d",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "46f2331f7a80f070c2a6930c7d6b8d76a005545e6e098cf62ea8795f553f8b7c"
+    },
+    {
+      "index": 81,
+      "timestamp": 1788014171.9556055,
+      "prev_hash": "46f2331f7a80f070c2a6930c7d6b8d76a005545e6e098cf62ea8795f553f8b7c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x79ccbc82f0bd48ab95a896ef",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a11c4f123696577de5549dbe0f8c0a2edff00d74e9d3aabe4b12d424094e1d34"
+    },
+    {
+      "index": 82,
+      "timestamp": 1788014182.9656448,
+      "prev_hash": "a11c4f123696577de5549dbe0f8c0a2edff00d74e9d3aabe4b12d424094e1d34",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8b0c30ab5deb440c9c057a19",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7b0ff9111cb3ee47a3dffb32790cd11c9ab999bf332ab143ea8da9edb9ad099e"
+    },
+    {
+      "index": 83,
+      "timestamp": 1788014193.9758785,
+      "prev_hash": "7b0ff9111cb3ee47a3dffb32790cd11c9ab999bf332ab143ea8da9edb9ad099e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x782e9504ea584d0d84b7e717",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "43805cd41f1420011469f825651e505579bc1e9f3a0d311f86a262c7fb3c72cc"
+    },
+    {
+      "index": 84,
+      "timestamp": 1788014204.9936624,
+      "prev_hash": "43805cd41f1420011469f825651e505579bc1e9f3a0d311f86a262c7fb3c72cc",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0158ae05d6034cf399155b1b",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "fc1daf0fa172b0e8c30da72e5b3f0f18f22b0021c470b2e590c6108492d85a25"
+    },
+    {
+      "index": 85,
+      "timestamp": 1788014216.006759,
+      "prev_hash": "fc1daf0fa172b0e8c30da72e5b3f0f18f22b0021c470b2e590c6108492d85a25",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xba668c5a18394019831eca14",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "fc8792c0158fad4439ad8c9e34c2cb9d642f6ccf7a8eafffc840bbe725374645"
+    },
+    {
+      "index": 86,
+      "timestamp": 1788014227.017422,
+      "prev_hash": "fc8792c0158fad4439ad8c9e34c2cb9d642f6ccf7a8eafffc840bbe725374645",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xeda635be61c2416785ccc178",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "613b65e2da2f0dad2ac69d1d8ac3401925dcf723de52c546532a274843858b73"
+    },
+    {
+      "index": 87,
+      "timestamp": 1788014238.0292225,
+      "prev_hash": "613b65e2da2f0dad2ac69d1d8ac3401925dcf723de52c546532a274843858b73",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc9d69c22485e4a76a4212256",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c5ce29d503cd604688722d5fe84b553b82c93070915a27978a5b1f2fe0e5e63b"
+    },
+    {
+      "index": 88,
+      "timestamp": 1788014249.040089,
+      "prev_hash": "c5ce29d503cd604688722d5fe84b553b82c93070915a27978a5b1f2fe0e5e63b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3ec5d699fee24f38a153a95c",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7d0a5b55c9e1804d6deea4bf30ef90d6f852818cd63ce2b9ffa4b36af89fedb3"
+    },
+    {
+      "index": 89,
+      "timestamp": 1788014260.0506752,
+      "prev_hash": "7d0a5b55c9e1804d6deea4bf30ef90d6f852818cd63ce2b9ffa4b36af89fedb3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x64a9e0e3e1864b1ea6ffb6f5",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c4258edebe2954528f16d8d1e05c5de5f8351764c638103ca3d94e58fa84cd73"
+    },
+    {
+      "index": 90,
+      "timestamp": 1788014271.0630186,
+      "prev_hash": "c4258edebe2954528f16d8d1e05c5de5f8351764c638103ca3d94e58fa84cd73",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa9f9fe1b59e24ea79c31c7bf",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a19bc2cb4d1c89c12689723067e993564a41d4ef1b0082df0ed7444a5e350ad3"
+    },
+    {
+      "index": 91,
+      "timestamp": 1788014282.074471,
+      "prev_hash": "a19bc2cb4d1c89c12689723067e993564a41d4ef1b0082df0ed7444a5e350ad3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4d945042ee6d4e33b2bf999c",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bc5cb53d678cca314959e86e6ea6e267f3c5263270dc4f67c6a46d8b68b3ac6d"
+    },
+    {
+      "index": 92,
+      "timestamp": 1788014293.0853646,
+      "prev_hash": "bc5cb53d678cca314959e86e6ea6e267f3c5263270dc4f67c6a46d8b68b3ac6d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x7500b9051bfd4c12bf36ae36",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f2bdbccb568dd34641895e0d11115e0d3042ff70df6f26185d0a81ee44655689"
+    },
+    {
+      "index": 93,
+      "timestamp": 1788014304.0976791,
+      "prev_hash": "f2bdbccb568dd34641895e0d11115e0d3042ff70df6f26185d0a81ee44655689",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa24b429701874bbcba4cab84",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "dd74dbbd75c0deb7e7468a44b78b4f9f1545e6323796824f90a9e0d92cc87f65"
+    },
+    {
+      "index": 94,
+      "timestamp": 1788014315.107914,
+      "prev_hash": "dd74dbbd75c0deb7e7468a44b78b4f9f1545e6323796824f90a9e0d92cc87f65",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x885809e435a8460ba084e6b0",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "1ad9029e271bbdb7f0c32cb1f0caecd58a74dd588d1a781a01d98a5ea117e2f5"
+    },
+    {
+      "index": 95,
+      "timestamp": 1788014326.118092,
+      "prev_hash": "1ad9029e271bbdb7f0c32cb1f0caecd58a74dd588d1a781a01d98a5ea117e2f5",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x98232e1a31f14a89a92c89b4",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6d22961e455b3caa673b49bc4c5ddab42e0b1767e044165fb3adecab0d037025"
+    },
+    {
+      "index": 96,
+      "timestamp": 1788014337.1336157,
+      "prev_hash": "6d22961e455b3caa673b49bc4c5ddab42e0b1767e044165fb3adecab0d037025",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe31f4c0e5a1744a29ae7809d",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3ccfcfd35343a31ddbe30ec1201994de667e550c444d45514f92b38325d60706"
+    },
+    {
+      "index": 97,
+      "timestamp": 1788014348.144686,
+      "prev_hash": "3ccfcfd35343a31ddbe30ec1201994de667e550c444d45514f92b38325d60706",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x07618c1ff2b2462088bcd8c3",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 65.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "391ba1f00c65a1ac9228795717891cde8c09ab0de0d884c09337234227d0c680"
+    },
+    {
+      "index": 98,
+      "timestamp": 1788014359.155511,
+      "prev_hash": "391ba1f00c65a1ac9228795717891cde8c09ab0de0d884c09337234227d0c680",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x6949075356b14f0d81abce1f",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d5e7eb7f0567cb2edd05b6c13df9189b289e98eae33b73977c034675a78c622b"
+    },
+    {
+      "index": 99,
+      "timestamp": 1788014370.1659439,
+      "prev_hash": "d5e7eb7f0567cb2edd05b6c13df9189b289e98eae33b73977c034675a78c622b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe6415e69d17d41b7ababbc0c",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3b96cdeb85d86eca6418753a2fa70ce1e444232889dc264de8045e2f0a17077a"
+    },
+    {
+      "index": 100,
+      "timestamp": 1788014381.1768565,
+      "prev_hash": "3b96cdeb85d86eca6418753a2fa70ce1e444232889dc264de8045e2f0a17077a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc18e0fc35d4940caabb3fe39",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bb0752b053bf25cbbad3158df03e0a1ceb464b6d794df7ee83f5b02f2f6f09d0"
+    },
+    {
+      "index": 101,
+      "timestamp": 1788014392.194575,
+      "prev_hash": "bb0752b053bf25cbbad3158df03e0a1ceb464b6d794df7ee83f5b02f2f6f09d0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x554f79a0c70344dd8ce4de8d",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0f7e80e2eaff401adc9ee80a7002ca66e7736a7f4a6ecedca639689c82d0a62a"
+    },
+    {
+      "index": 102,
+      "timestamp": 1788014403.2059753,
+      "prev_hash": "0f7e80e2eaff401adc9ee80a7002ca66e7736a7f4a6ecedca639689c82d0a62a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x52936d85c1b94e7fa810d757",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "22d238e555166d05f95248df9db14c1b16898a13a6cb6bee932d51a4a6e9f6e1"
+    },
+    {
+      "index": 103,
+      "timestamp": 1788014414.2163932,
+      "prev_hash": "22d238e555166d05f95248df9db14c1b16898a13a6cb6bee932d51a4a6e9f6e1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4d45c4e7407543078314405f",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b9668258d71b4ac852228d12611d9c47741e4734c8a1244e3ab27dce939dbb8d"
+    },
+    {
+      "index": 104,
+      "timestamp": 1788014425.227186,
+      "prev_hash": "b9668258d71b4ac852228d12611d9c47741e4734c8a1244e3ab27dce939dbb8d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9a37bd8df48b467fa8de8011",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8cc3282893c2221b02027a6825f70fe6051e5ece1f4b4e254fefbe8efacee78a"
+    },
+    {
+      "index": 105,
+      "timestamp": 1788014436.2388387,
+      "prev_hash": "8cc3282893c2221b02027a6825f70fe6051e5ece1f4b4e254fefbe8efacee78a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x45a83f4c1dab429ea81d25d0",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "65c00951c6cf81d3a8f104c4908e4d554f3c6e7573b2f7ec493a8c70575afe52"
+    },
+    {
+      "index": 106,
+      "timestamp": 1788014447.250002,
+      "prev_hash": "65c00951c6cf81d3a8f104c4908e4d554f3c6e7573b2f7ec493a8c70575afe52",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x18e76e5ad619403e8caadaa2",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 96.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "642525583fbcc9d6a82db399c607a801006646d3f54e7e270262b2f3982f4ec4"
+    },
+    {
+      "index": 107,
+      "timestamp": 1788014458.2612488,
+      "prev_hash": "642525583fbcc9d6a82db399c607a801006646d3f54e7e270262b2f3982f4ec4",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf9ebf9b2059e4019963b1c77",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "96b32d0b53047441be3986fb1c2beffca9343defb8320313e0a81b15a4986933"
+    },
+    {
+      "index": 108,
+      "timestamp": 1788014469.2734272,
+      "prev_hash": "96b32d0b53047441be3986fb1c2beffca9343defb8320313e0a81b15a4986933",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x264de978d5c0407c928ca619",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "755d6b16608019b0f8953ea0d6e342f3a7fbefd9927cacbcbc5cfccf3c407eaf"
+    },
+    {
+      "index": 109,
+      "timestamp": 1788014480.294334,
+      "prev_hash": "755d6b16608019b0f8953ea0d6e342f3a7fbefd9927cacbcbc5cfccf3c407eaf",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa8f99a31e8cf4fb4aba1b81f",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "26ff209c0af7bf368863200ae771ba95d32640d2624f984ba397e18ffcb667f2"
+    },
+    {
+      "index": 110,
+      "timestamp": 1788015128.3931472,
+      "prev_hash": "26ff209c0af7bf368863200ae771ba95d32640d2624f984ba397e18ffcb667f2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf7f66d5793534e338256c3b5",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4562ea59b3873163df89c14bf9dd9afecff0a830c1a75b30d630555b4f696e2e"
+    },
+    {
+      "index": 111,
+      "timestamp": 1788015139.42831,
+      "prev_hash": "4562ea59b3873163df89c14bf9dd9afecff0a830c1a75b30d630555b4f696e2e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xef4f9d6d71d14efa8e778eb2",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ddc81f826b619993c2bbb4be9cfcfc6656d58d45870c809897223610f4ee00a2"
+    },
+    {
+      "index": 112,
+      "timestamp": 1788015150.4417343,
+      "prev_hash": "ddc81f826b619993c2bbb4be9cfcfc6656d58d45870c809897223610f4ee00a2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9fbca3e6f31b425194eb4977",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8bd9123114cafc25a5c81da531db6ae79f46db53ffe095ed1ccf4c4838e4ca13"
+    },
+    {
+      "index": 113,
+      "timestamp": 1788015161.4522762,
+      "prev_hash": "8bd9123114cafc25a5c81da531db6ae79f46db53ffe095ed1ccf4c4838e4ca13",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc86d15176bad4a6084063b26",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "18a81e3647c5f60b1c0b05e22d3a076963112c38adc391ca947b45d35c3279e4"
+    },
+    {
+      "index": 114,
+      "timestamp": 1788015172.4633918,
+      "prev_hash": "18a81e3647c5f60b1c0b05e22d3a076963112c38adc391ca947b45d35c3279e4",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf5a21320bc25482fac2dfc05",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9d5bed56547475a54309098e2d1a13826a74df6832d40a223b3ca4680a5639dc"
+    },
+    {
+      "index": 115,
+      "timestamp": 1788015183.475534,
+      "prev_hash": "9d5bed56547475a54309098e2d1a13826a74df6832d40a223b3ca4680a5639dc",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2c2aac73403e4d10bca16a8d",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "45c018b8839d64c41eea97ef4c22b7e43ee02e5221f04b0b31cf3cf89bcdcf2d"
+    },
+    {
+      "index": 116,
+      "timestamp": 1788015194.4901752,
+      "prev_hash": "45c018b8839d64c41eea97ef4c22b7e43ee02e5221f04b0b31cf3cf89bcdcf2d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8b65c96edde7426495901469",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d708a29c93b3f4cb5a0aa953f08e5901003bf1df4ec1a68e952fa4f3238b229d"
+    },
+    {
+      "index": 117,
+      "timestamp": 1788015205.5013278,
+      "prev_hash": "d708a29c93b3f4cb5a0aa953f08e5901003bf1df4ec1a68e952fa4f3238b229d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x09c57f9686bb4f72b0a0938d",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c7bce71c3aad8ac88ec78ec5b41ed0272837255e29893b31664811c4d92ce02e"
+    },
+    {
+      "index": 118,
+      "timestamp": 1788015216.514541,
+      "prev_hash": "c7bce71c3aad8ac88ec78ec5b41ed0272837255e29893b31664811c4d92ce02e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9ab3e1ac1c6744b0847cd987",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "228a1d4fb825f51efad8f5703fd6459ee68daf43ec7eff548ba05396adb4c7ba"
+    },
+    {
+      "index": 119,
+      "timestamp": 1788015227.527803,
+      "prev_hash": "228a1d4fb825f51efad8f5703fd6459ee68daf43ec7eff548ba05396adb4c7ba",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc913eb47649b4a3696da697d",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "58b45117289a3cc4f01ef64e260454b880f0a0d142491d589b845c2527eab572"
+    },
+    {
+      "index": 120,
+      "timestamp": 1788015238.5416079,
+      "prev_hash": "58b45117289a3cc4f01ef64e260454b880f0a0d142491d589b845c2527eab572",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x67446d5220d74b55b69cd573",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ee1be935b2ae4371eef7a9f4c452145322a9a028233dd05ab2c3776af133023b"
+    },
+    {
+      "index": 121,
+      "timestamp": 1788015249.5543847,
+      "prev_hash": "ee1be935b2ae4371eef7a9f4c452145322a9a028233dd05ab2c3776af133023b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xab23e6b2345a4faf9fb36b78",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 65.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d9bc4a3e140eef8ae687232736fe1c9a1ec06d8fa972d23b436d69882ce7f9bc"
+    },
+    {
+      "index": 122,
+      "timestamp": 1788015260.568147,
+      "prev_hash": "d9bc4a3e140eef8ae687232736fe1c9a1ec06d8fa972d23b436d69882ce7f9bc",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4baabe8ee6f74b18bbf63b4f",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "14048eb3bfdf58ecff237dcecceb00ba689c652af5a71f4baed9ad3ffbdcd91f"
+    },
+    {
+      "index": 123,
+      "timestamp": 1788015271.5808709,
+      "prev_hash": "14048eb3bfdf58ecff237dcecceb00ba689c652af5a71f4baed9ad3ffbdcd91f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb4b7929932934aa2811cbd22",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f5db5b8d091c8a798e37db0b680445ab177c68d67711de185e2b030e9c79838c"
+    },
+    {
+      "index": 124,
+      "timestamp": 1788015282.5942667,
+      "prev_hash": "f5db5b8d091c8a798e37db0b680445ab177c68d67711de185e2b030e9c79838c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x64d3f34340644f2d8cb79159",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "e5dca42f0e80ca82885b294ee4bacf21cda2ba2f67ab58140036f296fdf7cc1f"
+    },
+    {
+      "index": 125,
+      "timestamp": 1788015293.6080709,
+      "prev_hash": "e5dca42f0e80ca82885b294ee4bacf21cda2ba2f67ab58140036f296fdf7cc1f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa1b9ee5c178a42f88c6b0dbc",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f5a151717a13332f2e59f4f38cfb8985c613eb08ac5dd642001ca468a1886fa3"
+    },
+    {
+      "index": 126,
+      "timestamp": 1788015304.6214542,
+      "prev_hash": "f5a151717a13332f2e59f4f38cfb8985c613eb08ac5dd642001ca468a1886fa3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf2abf706c7bc4fa58140aad5",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6afadcf4fa26b5772fe41b210eba6a561d43f6d81af42907ba3dbd737499701f"
+    },
+    {
+      "index": 127,
+      "timestamp": 1788015315.6367831,
+      "prev_hash": "6afadcf4fa26b5772fe41b210eba6a561d43f6d81af42907ba3dbd737499701f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x42b72232984347c499e803a9",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "de94bac41aedff0a3baab3409b1df75232175aaa929673e92d836945f9c8cc53"
+    },
+    {
+      "index": 128,
+      "timestamp": 1788015326.6502872,
+      "prev_hash": "de94bac41aedff0a3baab3409b1df75232175aaa929673e92d836945f9c8cc53",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x85f59626de7a49379c90520b",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a9693b2d5b0b460f610dc986f1ae9406d7c8a9a26ea77353fbca0ca4c3f3dc1d"
+    },
+    {
+      "index": 129,
+      "timestamp": 1788015337.6640499,
+      "prev_hash": "a9693b2d5b0b460f610dc986f1ae9406d7c8a9a26ea77353fbca0ca4c3f3dc1d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfcad1478492940c4b69c7087",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "21a66b978d8e8ec46acecacdb108eb9433594e891793d21217fdf22c8b112eec"
+    },
+    {
+      "index": 130,
+      "timestamp": 1788015348.6831074,
+      "prev_hash": "21a66b978d8e8ec46acecacdb108eb9433594e891793d21217fdf22c8b112eec",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x50f12b3c93e74883a62a5696",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 96.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4e4e01e2d7c7197e644b0ee2096e84d3233ac0c20d6cee6f3e9b726cda484235"
+    },
+    {
+      "index": 131,
+      "timestamp": 1788015359.6974251,
+      "prev_hash": "4e4e01e2d7c7197e644b0ee2096e84d3233ac0c20d6cee6f3e9b726cda484235",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa92b8d69da06491088915543",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "97707653243232ca8a7c1a33b32728bdcdfe05c90db3f2372da8b094cde66b18"
+    },
+    {
+      "index": 132,
+      "timestamp": 1788015370.718878,
+      "prev_hash": "97707653243232ca8a7c1a33b32728bdcdfe05c90db3f2372da8b094cde66b18",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x6d2ddf51fc0c498d80112b04",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b6e81717c7547d49878ec3542390fb7ef172df7b193296236042b347efd2fbf6"
+    },
+    {
+      "index": 133,
+      "timestamp": 1788015381.7325025,
+      "prev_hash": "b6e81717c7547d49878ec3542390fb7ef172df7b193296236042b347efd2fbf6",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x7652bb6fe7d5492c9036e513",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d65cf03de6d5c36e53730df7f16c6010433fc90534ab620e91f83bdad5a229a4"
+    },
+    {
+      "index": 134,
+      "timestamp": 1788015392.7482457,
+      "prev_hash": "d65cf03de6d5c36e53730df7f16c6010433fc90534ab620e91f83bdad5a229a4",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3ed9933331df4078b567d680",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f6df2114ddae1d23eccfcfe300549fcd3013d3e1c05693cfa61ef8956aa757ba"
+    },
+    {
+      "index": 135,
+      "timestamp": 1788015403.761439,
+      "prev_hash": "f6df2114ddae1d23eccfcfe300549fcd3013d3e1c05693cfa61ef8956aa757ba",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0b467fcd94a74e449925e10d",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "02d0123b0d8ee348bff1b0ac8ce2a49b8c65998cf167938a768cb95698709bb5"
+    },
+    {
+      "index": 136,
+      "timestamp": 1788015414.7815514,
+      "prev_hash": "02d0123b0d8ee348bff1b0ac8ce2a49b8c65998cf167938a768cb95698709bb5",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0fe36168c53c43b4b4693dba",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5de6e934c15b2b115dea8e3e098048c2c8eb297ce0ff8bbdf9ec6dc9146dfc0b"
+    },
+    {
+      "index": 137,
+      "timestamp": 1788015774.0359328,
+      "prev_hash": "5de6e934c15b2b115dea8e3e098048c2c8eb297ce0ff8bbdf9ec6dc9146dfc0b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x51a3b4cd31a54254a3abf0ee",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 60.3,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "75a129beee5c35e138d2a19a67e3326eda6c3caee083637dc51da9608e33b18e"
+    },
+    {
+      "index": 138,
+      "timestamp": 1788015785.080865,
+      "prev_hash": "75a129beee5c35e138d2a19a67e3326eda6c3caee083637dc51da9608e33b18e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x706b2443328a45968dea0dd8",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f231b09d1f3e4daf49339310a651e720008ae70d48886fee5c5bda5d264111e6"
+    },
+    {
+      "index": 139,
+      "timestamp": 1788015796.0942845,
+      "prev_hash": "f231b09d1f3e4daf49339310a651e720008ae70d48886fee5c5bda5d264111e6",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9fdc878ba4d14df78704b968",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4c003bb327d0fc898f35091a93c34ce408610497bfa4a80df693c6b82808f2ac"
+    },
+    {
+      "index": 140,
+      "timestamp": 1788015807.1072338,
+      "prev_hash": "4c003bb327d0fc898f35091a93c34ce408610497bfa4a80df693c6b82808f2ac",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2a3706ef26f04a3e9d036329",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "02510208bdba4e4be5dfd998b07381ddfa2053dd176fa9c36df1e11e141d6db6"
+    },
+    {
+      "index": 141,
+      "timestamp": 1788015818.128407,
+      "prev_hash": "02510208bdba4e4be5dfd998b07381ddfa2053dd176fa9c36df1e11e141d6db6",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfc15e4a1cc4848fd9d40baef",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "582326ad4f0fb2fbff14eb3f72a474e0956062a971cb006f5cae815bb96c761c"
+    },
+    {
+      "index": 142,
+      "timestamp": 1788015829.153751,
+      "prev_hash": "582326ad4f0fb2fbff14eb3f72a474e0956062a971cb006f5cae815bb96c761c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x00015ed384fe451c87e5acf9",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b25b4b9542e982eb646c3275115a69069a38067680d4b174483eb9adc13eff4d"
+    },
+    {
+      "index": 143,
+      "timestamp": 1788015840.167622,
+      "prev_hash": "b25b4b9542e982eb646c3275115a69069a38067680d4b174483eb9adc13eff4d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x5a30a4000a8244a89b687d39",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0365eae02c3c37420b994217e41df6dbd01650f94dca51ceafc72fbaebc63dca"
+    },
+    {
+      "index": 144,
+      "timestamp": 1788015851.1986275,
+      "prev_hash": "0365eae02c3c37420b994217e41df6dbd01650f94dca51ceafc72fbaebc63dca",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x131cd5bbe5b848ff880ea20d",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "308eda694df7fe3186556cb81d19aae46cbceb2c5470e76d1943778c89ed86b9"
+    },
+    {
+      "index": 145,
+      "timestamp": 1788015862.2118192,
+      "prev_hash": "308eda694df7fe3186556cb81d19aae46cbceb2c5470e76d1943778c89ed86b9",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1c23e2f24c3a409a838652bf",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 71.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ed3da0d8ee23006e1161b2d4fc6758437df0701f009d86fdef8b75174636ed3b"
+    },
+    {
+      "index": 146,
+      "timestamp": 1788015873.231062,
+      "prev_hash": "ed3da0d8ee23006e1161b2d4fc6758437df0701f009d86fdef8b75174636ed3b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb89543598bdc442c99e6a550",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bdb1e24b0c5d14d0b39715b712484c23d6269ec15222208f34f206747ff69626"
+    },
+    {
+      "index": 147,
+      "timestamp": 1788015884.256423,
+      "prev_hash": "bdb1e24b0c5d14d0b39715b712484c23d6269ec15222208f34f206747ff69626",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2b9b97b3e446469dba9ff0b5",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "392ae52e20c40d6332082c707258275910cac1836dc3bc09fe0d7b9631f25759"
+    },
+    {
+      "index": 148,
+      "timestamp": 1788015895.2968395,
+      "prev_hash": "392ae52e20c40d6332082c707258275910cac1836dc3bc09fe0d7b9631f25759",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x25b845eb4a53408db9994b05",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "36b773edf20e0987c24d1dc447d67862b12b7db9da42cf886b37051e1b8748cb"
+    },
+    {
+      "index": 149,
+      "timestamp": 1788015906.3111565,
+      "prev_hash": "36b773edf20e0987c24d1dc447d67862b12b7db9da42cf886b37051e1b8748cb",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdd534ac2a54f4ef680964455",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b4d463b040005bc4673684552d91de15c3fcf2bd636fe3bfd2af852bad43d0f8"
+    },
+    {
+      "index": 150,
+      "timestamp": 1788015917.3379486,
+      "prev_hash": "b4d463b040005bc4673684552d91de15c3fcf2bd636fe3bfd2af852bad43d0f8",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xeeaf7e7d3bab4f8fb205f779",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5da6149a8476ef3ad70197510c459f96b67d8e68ab7a2bcaada54d597d733d7d"
+    },
+    {
+      "index": 151,
+      "timestamp": 1788015928.362298,
+      "prev_hash": "5da6149a8476ef3ad70197510c459f96b67d8e68ab7a2bcaada54d597d733d7d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x117b14ccc8cd4a8380ae820c",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b50ee722afdfe3adb1438f03f8c2b531c28f31336af6f31ddb667e1c15e88375"
+    },
+    {
+      "index": 152,
+      "timestamp": 1788015939.3853118,
+      "prev_hash": "b50ee722afdfe3adb1438f03f8c2b531c28f31336af6f31ddb667e1c15e88375",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa33e7e6ce58c4bc6b1b7b3d4",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "127243c724e83b01d12fb6bd83c550605cda67abdea23992ad211c234a5802b7"
+    },
+    {
+      "index": 153,
+      "timestamp": 1788015950.4117448,
+      "prev_hash": "127243c724e83b01d12fb6bd83c550605cda67abdea23992ad211c234a5802b7",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0cd1a358723749fb97b72b38",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 81.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "de51068e9ba170c65016bce00236bc700bec6dcb38e2fcd305a075dfddc9cff0"
+    },
+    {
+      "index": 154,
+      "timestamp": 1788015961.4332097,
+      "prev_hash": "de51068e9ba170c65016bce00236bc700bec6dcb38e2fcd305a075dfddc9cff0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x6046ea743f154cc9922a5766",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "965764e43d8a7d0ab069bc71e53f6f4502fcb5cf440610fa6241b091300410d4"
+    },
+    {
+      "index": 155,
+      "timestamp": 1788015972.4463422,
+      "prev_hash": "965764e43d8a7d0ab069bc71e53f6f4502fcb5cf440610fa6241b091300410d4",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb5b6d1e4d8794f7cafb9783e",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "29692ed1a4e1ab7d85595747fd7d4b5926181212bd0a1f7e0c1f4114d8bd6051"
+    },
+    {
+      "index": 156,
+      "timestamp": 1788015983.4671507,
+      "prev_hash": "29692ed1a4e1ab7d85595747fd7d4b5926181212bd0a1f7e0c1f4114d8bd6051",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x43087a98c5cf4c98bf3e53f0",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0f09bb151b215b0d36426466a6a74fd74e5c59c4d31be9e1ffab5ac81b53b553"
+    },
+    {
+      "index": 157,
+      "timestamp": 1788016037.6862276,
+      "prev_hash": "0f09bb151b215b0d36426466a6a74fd74e5c59c4d31be9e1ffab5ac81b53b553",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc472189f6df84cf1845556c1",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "aa58c6ee4466c259a86edc5cd47ca318093daeb086004b22be3e5f141f519de3"
+    },
+    {
+      "index": 158,
+      "timestamp": 1788016048.7377632,
+      "prev_hash": "aa58c6ee4466c259a86edc5cd47ca318093daeb086004b22be3e5f141f519de3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdb57975cd47f406ba764a922",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3aa0132de26145e9649d0c53c8e60863a6e3f2087f15a3e229eb3ba2ade6154a"
+    },
+    {
+      "index": 159,
+      "timestamp": 1788016059.7544558,
+      "prev_hash": "3aa0132de26145e9649d0c53c8e60863a6e3f2087f15a3e229eb3ba2ade6154a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x40f5a833783a498b81e39c4e",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8ac03dd3a1262c220c5657bc3ec1efd263723d3268335ab1e1005a3c61c9579d"
+    },
+    {
+      "index": 160,
+      "timestamp": 1788016070.7716432,
+      "prev_hash": "8ac03dd3a1262c220c5657bc3ec1efd263723d3268335ab1e1005a3c61c9579d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x83858c8040494777befacc97",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "e8d9318204872f2ecd6ea9f64fd90f2c55993ee9711dfe30940ba1982f116815"
+    },
+    {
+      "index": 161,
+      "timestamp": 1788016081.7883081,
+      "prev_hash": "e8d9318204872f2ecd6ea9f64fd90f2c55993ee9711dfe30940ba1982f116815",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2d4623cc899447f8960ac24b",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "dfc15f76bab9a228954ed337c0ac3994a10090e4d69d76b88aa28004375bbf6c"
+    },
+    {
+      "index": 162,
+      "timestamp": 1788016092.804231,
+      "prev_hash": "dfc15f76bab9a228954ed337c0ac3994a10090e4d69d76b88aa28004375bbf6c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf51cab201b6e44339f8607b6",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "11370ee76b642d9f7d81229f83331c3e5b10d70d1be6646bd671013168784f84"
+    },
+    {
+      "index": 163,
+      "timestamp": 1788016103.8216615,
+      "prev_hash": "11370ee76b642d9f7d81229f83331c3e5b10d70d1be6646bd671013168784f84",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x69aea9ddcb254f4caedb8717",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "65f91238d470d15420e75a3827e831e6f0907e1f004a98ef9206256373ed36b9"
+    },
+    {
+      "index": 164,
+      "timestamp": 1788016114.839402,
+      "prev_hash": "65f91238d470d15420e75a3827e831e6f0907e1f004a98ef9206256373ed36b9",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x62c0bf466cc04b019a8c2a8b",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "cdcb7f68c462bcc6976f13efab7da9c5deb71fd8cc9540f29903ee0b3e9e6b8b"
+    },
+    {
+      "index": 165,
+      "timestamp": 1788016125.8541925,
+      "prev_hash": "cdcb7f68c462bcc6976f13efab7da9c5deb71fd8cc9540f29903ee0b3e9e6b8b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdb9cef19a5034ca496222b3d",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9ae45160982d620da263e313449e674940229ddb52fa68412d3562ad2743e73a"
+    },
+    {
+      "index": 166,
+      "timestamp": 1788016136.8720915,
+      "prev_hash": "9ae45160982d620da263e313449e674940229ddb52fa68412d3562ad2743e73a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x873ca826c13046658af0eabf",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a6b42844d20857e0330335294eef97c4cb234de4c3e0f61e7db73e84c93abbd1"
+    },
+    {
+      "index": 167,
+      "timestamp": 1788016147.88808,
+      "prev_hash": "a6b42844d20857e0330335294eef97c4cb234de4c3e0f61e7db73e84c93abbd1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe67a88f942df499b97f9f5fc",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "efcae07fced5f1854407e7af4879401c5212025d253201862b33bcef44c0bccd"
+    },
+    {
+      "index": 168,
+      "timestamp": 1788016158.9027288,
+      "prev_hash": "efcae07fced5f1854407e7af4879401c5212025d253201862b33bcef44c0bccd",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc406037acc6e413d96e724d6",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d942fda83b87a4a3626ffb387ea78b3d1231130efee84c479994b25257d6357b"
+    },
+    {
+      "index": 169,
+      "timestamp": 1788016169.9330215,
+      "prev_hash": "d942fda83b87a4a3626ffb387ea78b3d1231130efee84c479994b25257d6357b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xceeb1be0616f415e80d8867b",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "34e4068c7c0d4fb2accb143956296801a339b70a08f813b18a0baadeac34dd90"
+    },
+    {
+      "index": 170,
+      "timestamp": 1788016180.9563348,
+      "prev_hash": "34e4068c7c0d4fb2accb143956296801a339b70a08f813b18a0baadeac34dd90",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x08fc05d5b7a74901ac529cc1",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d42f346e6642f8498a7ee5c0131d002a5380805c34037f5dddf4a86a0aa00923"
+    },
+    {
+      "index": 171,
+      "timestamp": 1788016191.971781,
+      "prev_hash": "d42f346e6642f8498a7ee5c0131d002a5380805c34037f5dddf4a86a0aa00923",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3579c127204e43ab992be814",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6c5b56d6f3aa64770b49c734666d449576317e2fc91e8b578a42503de9b964be"
+    },
+    {
+      "index": 172,
+      "timestamp": 1788016202.9868498,
+      "prev_hash": "6c5b56d6f3aa64770b49c734666d449576317e2fc91e8b578a42503de9b964be",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x00c0a4348a9649dab0f4b0cd",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "25c63a4795c7ca7d733e37729ff2624f00b30ec30ed9a00460861e0beb30a693"
+    },
+    {
+      "index": 173,
+      "timestamp": 1788016214.008387,
+      "prev_hash": "25c63a4795c7ca7d733e37729ff2624f00b30ec30ed9a00460861e0beb30a693",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x64dbe0bcf5f248558a15dd77",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f1933c988b2b0d1e1a895ac3bab94d39894aed21c7f9d026e1c51e08f965d75a"
+    },
+    {
+      "index": 174,
+      "timestamp": 1788016225.0243435,
+      "prev_hash": "f1933c988b2b0d1e1a895ac3bab94d39894aed21c7f9d026e1c51e08f965d75a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xeef1e1242329477ab1768a26",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7d6df615fdb9be2c5ff0a12d358d466e711b4dd1ecafa93514032a3cd16b1d4b"
+    },
+    {
+      "index": 175,
+      "timestamp": 1788016236.0399415,
+      "prev_hash": "7d6df615fdb9be2c5ff0a12d358d466e711b4dd1ecafa93514032a3cd16b1d4b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdfd4296c976f4d5892f6a5e9",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9663a22177863bfbba3e53d78ef451dc5b9e6336ff103fffe50c5dc1a6ca8e44"
+    },
+    {
+      "index": 176,
+      "timestamp": 1788016247.0559256,
+      "prev_hash": "9663a22177863bfbba3e53d78ef451dc5b9e6336ff103fffe50c5dc1a6ca8e44",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8e0bc5838af5495ca70c9b2f",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "30fda2d91e05038aae57753eadae01be8fe0eb37ca770f9b5f325bba61990227"
+    },
+    {
+      "index": 177,
+      "timestamp": 1788016258.0713294,
+      "prev_hash": "30fda2d91e05038aae57753eadae01be8fe0eb37ca770f9b5f325bba61990227",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe3e50279d2154502a33b82c7",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4ac8dccf25a7c008c81225feae187d351c7749b2f2417e180f4d3a395e9d4349"
+    },
+    {
+      "index": 178,
+      "timestamp": 1788016269.08745,
+      "prev_hash": "4ac8dccf25a7c008c81225feae187d351c7749b2f2417e180f4d3a395e9d4349",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2f901ff18edd4d508188866e",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.4,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "564b2d1d9ab95bd4f8acc444d3d47ea6009ab9de94340a6cd28329cc35dfd08a"
+    },
+    {
+      "index": 179,
+      "timestamp": 1788016280.110216,
+      "prev_hash": "564b2d1d9ab95bd4f8acc444d3d47ea6009ab9de94340a6cd28329cc35dfd08a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x94c3e0fd58e84c2e87770190",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "34c97a13788f2d3004e4055ce094c913795baf521d20225636277621647f0c32"
+    },
+    {
+      "index": 180,
+      "timestamp": 1788016291.1256819,
+      "prev_hash": "34c97a13788f2d3004e4055ce094c913795baf521d20225636277621647f0c32",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xff70d13ba9394eb2879b4993",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bcf91d1c8727c8c064898c4c998048b704ef1b49e2f77183f21d5a197d50093d"
+    },
+    {
+      "index": 181,
+      "timestamp": 1788016302.1422641,
+      "prev_hash": "bcf91d1c8727c8c064898c4c998048b704ef1b49e2f77183f21d5a197d50093d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4494163a34294b06952fc083",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 98.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "99e68e7b8fb1048eb09a2126d4d2d1b375af3808d4d1df28df34e4cb35a86bf0"
+    },
+    {
+      "index": 182,
+      "timestamp": 1788016313.1574738,
+      "prev_hash": "99e68e7b8fb1048eb09a2126d4d2d1b375af3808d4d1df28df34e4cb35a86bf0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x832cb3639d63427593aadb87",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "217af2977ff6fc5484d85cc2dc5ad61966271c4849d49e63062ba593081faa46"
+    },
+    {
+      "index": 183,
+      "timestamp": 1788016471.9724917,
+      "prev_hash": "217af2977ff6fc5484d85cc2dc5ad61966271c4849d49e63062ba593081faa46",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x78c1d446915e4eef957b4eed",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4e8913e52294f700b404878f94b2563e8656011226b41af7ea22dd9c9a9a6304"
+    },
+    {
+      "index": 184,
+      "timestamp": 1788016483.0391629,
+      "prev_hash": "4e8913e52294f700b404878f94b2563e8656011226b41af7ea22dd9c9a9a6304",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc05f4b73320b4ecdbc3a480e",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0c571beddd3898419987f307198190e01ff3b89015454a36f51e599dad0a234e"
+    },
+    {
+      "index": 185,
+      "timestamp": 1788016494.0602245,
+      "prev_hash": "0c571beddd3898419987f307198190e01ff3b89015454a36f51e599dad0a234e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xccaa851f58f24bb184401578",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 81.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "96f8a44615a1e967cc8d078dbd47b625528ed3eeb962c7965f2fd89a63f17320"
+    },
+    {
+      "index": 186,
+      "timestamp": 1788016505.075988,
+      "prev_hash": "96f8a44615a1e967cc8d078dbd47b625528ed3eeb962c7965f2fd89a63f17320",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf0e63156fca04b7997743789",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ee87b6a62bc4aedf7990d9431b611b3296359af4e8220aea5509d6320287acb3"
+    },
+    {
+      "index": 187,
+      "timestamp": 1788016516.0928617,
+      "prev_hash": "ee87b6a62bc4aedf7990d9431b611b3296359af4e8220aea5509d6320287acb3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x4ced1d06c9da4ba2ba826dc9",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c55e2b477daba1e8cf0ac7e23c5f7a9ec02989461c6be84a19d822b1f9eee0f6"
+    },
+    {
+      "index": 188,
+      "timestamp": 1788016527.11097,
+      "prev_hash": "c55e2b477daba1e8cf0ac7e23c5f7a9ec02989461c6be84a19d822b1f9eee0f6",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8c6a7793a0d94c1eb6279324",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7de55fb3fa014d9fd59700596b13204f4d6356b84cff97d49aa4f4f66c542b78"
+    },
+    {
+      "index": 189,
+      "timestamp": 1788016538.1304338,
+      "prev_hash": "7de55fb3fa014d9fd59700596b13204f4d6356b84cff97d49aa4f4f66c542b78",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9630d6ef67834ebe8c25c237",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 96.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4196678355261b24b04c7a18c91e37ad9e67a77461953ff100d24cf20082fc77"
+    },
+    {
+      "index": 190,
+      "timestamp": 1788016549.149975,
+      "prev_hash": "4196678355261b24b04c7a18c91e37ad9e67a77461953ff100d24cf20082fc77",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe6908e2b067441d29d37e539",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ecda06ae6ff2870be6e604fb954b2a38685c1e835fa0fdd3142c961d80451438"
+    },
+    {
+      "index": 191,
+      "timestamp": 1788016560.1668713,
+      "prev_hash": "ecda06ae6ff2870be6e604fb954b2a38685c1e835fa0fdd3142c961d80451438",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x88cc355e403e449eba33f2dc",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9ef2a83c5de3f8c9bd29de71bde2474119abb11bb559319cb8d9ba2ce84cf6f1"
+    },
+    {
+      "index": 192,
+      "timestamp": 1788016571.183629,
+      "prev_hash": "9ef2a83c5de3f8c9bd29de71bde2474119abb11bb559319cb8d9ba2ce84cf6f1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x5efa1ed8315643cb94a05a88",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "320c0f5191583a3ef90c9472108d8509efc99720a0ff16a987f96d02d53b6352"
+    },
+    {
+      "index": 193,
+      "timestamp": 1788016582.2012317,
+      "prev_hash": "320c0f5191583a3ef90c9472108d8509efc99720a0ff16a987f96d02d53b6352",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9026007278604302ba039fb1",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3c50593c12008fcdfa7dec9e619f4a81cf6d95402ea9a148ddaafb9036245f32"
+    },
+    {
+      "index": 194,
+      "timestamp": 1788016593.2257764,
+      "prev_hash": "3c50593c12008fcdfa7dec9e619f4a81cf6d95402ea9a148ddaafb9036245f32",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb4213701e0454eb991849a33",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "eba4ae3541342f62b8175217ef208549e743a49495c7c773c26c2d8d79a80791"
+    },
+    {
+      "index": 195,
+      "timestamp": 1788016604.2421155,
+      "prev_hash": "eba4ae3541342f62b8175217ef208549e743a49495c7c773c26c2d8d79a80791",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2c7edc5ee40c4149b28a74a4",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3a32050e1ac780a9423387a865cd65b0d2a4e49505ede22869fc3608ae7de7ae"
+    },
+    {
+      "index": 196,
+      "timestamp": 1788016615.2604928,
+      "prev_hash": "3a32050e1ac780a9423387a865cd65b0d2a4e49505ede22869fc3608ae7de7ae",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe7b703bb6d334b3e8261acd5",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "11dbcca9662383954098e546569f73637de7928d77b77c9aebbb9ebbba5d727d"
+    },
+    {
+      "index": 197,
+      "timestamp": 1788016626.290971,
+      "prev_hash": "11dbcca9662383954098e546569f73637de7928d77b77c9aebbb9ebbba5d727d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1d7ba3edfbe94529ae63dc8f",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.4,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c332221e9f09c4d2a42655577687383805f80f8bfb9320ee93355a366245e767"
+    },
+    {
+      "index": 198,
+      "timestamp": 1788016637.308221,
+      "prev_hash": "c332221e9f09c4d2a42655577687383805f80f8bfb9320ee93355a366245e767",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x34ec680beb584769ade3f09c",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "1de1457143a8eb2d4a57ed0d8b6397a6c18099382b46dbbb900d1d0bbf950a21"
+    },
+    {
+      "index": 199,
+      "timestamp": 1788016648.3363621,
+      "prev_hash": "1de1457143a8eb2d4a57ed0d8b6397a6c18099382b46dbbb900d1d0bbf950a21",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x361f375b05294e269bbf83b5",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "740b00218bfee6c31807b6d23a4696eef1417ce9bfa7a86efddf57dcf7708adf"
+    },
+    {
+      "index": 200,
+      "timestamp": 1788016659.3542178,
+      "prev_hash": "740b00218bfee6c31807b6d23a4696eef1417ce9bfa7a86efddf57dcf7708adf",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc23ff910d189445cba788a92",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "477e689082bbe5cfc6e7217e4e0e0decf3a6029adbc5e2f1f2ec030530887abe"
+    },
+    {
+      "index": 201,
+      "timestamp": 1788016670.3725126,
+      "prev_hash": "477e689082bbe5cfc6e7217e4e0e0decf3a6029adbc5e2f1f2ec030530887abe",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfb1288340c0a49c6be106ed2",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "135cf02ec52a0fb4748c51cb97735616231632c22ef16b1ec07733c74bc135bb"
+    },
+    {
+      "index": 202,
+      "timestamp": 1788016681.3905685,
+      "prev_hash": "135cf02ec52a0fb4748c51cb97735616231632c22ef16b1ec07733c74bc135bb",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc695c3a89f974933a4bea29c",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0ea4f1bb884a44937ac859f29670f7b449c87aeed2a3917e03a130a2f4e8cb83"
+    },
+    {
+      "index": 203,
+      "timestamp": 1788016692.4084399,
+      "prev_hash": "0ea4f1bb884a44937ac859f29670f7b449c87aeed2a3917e03a130a2f4e8cb83",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfc03531d48fc4b7d81273619",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0ec8cdc1ea1ba44522147efe8ae06799dce5c47aae893d4a057575030630af2f"
+    },
+    {
+      "index": 204,
+      "timestamp": 1788016703.4250624,
+      "prev_hash": "0ec8cdc1ea1ba44522147efe8ae06799dce5c47aae893d4a057575030630af2f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x374ca31fae184524a531eaf1",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bd74d8058a39b504c8657a5373207928552c65160401bf150a276e1159d64f19"
+    },
+    {
+      "index": 205,
+      "timestamp": 1788018382.4590309,
+      "prev_hash": "bd74d8058a39b504c8657a5373207928552c65160401bf150a276e1159d64f19",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9d5e185b2ac84dbeaf78ddb4",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "66495065fa29a1435eab1fa6dc035e0ac46adfdfe5cf92c4439ecd3910b44f11"
+    },
+    {
+      "index": 206,
+      "timestamp": 1788018393.5010886,
+      "prev_hash": "66495065fa29a1435eab1fa6dc035e0ac46adfdfe5cf92c4439ecd3910b44f11",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x92bada3df0a04a978ca5eceb",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3614ec4964cb83875bde7ee0577ba7777785b786ef9ba8289549df3313c68c5d"
+    },
+    {
+      "index": 207,
+      "timestamp": 1788018404.518413,
+      "prev_hash": "3614ec4964cb83875bde7ee0577ba7777785b786ef9ba8289549df3313c68c5d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xff97688589314860a3b7db5e",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0ef8942d781f66ead2bb2006715e4205e57e23a18fa8915b9c8f177da712fadd"
+    },
+    {
+      "index": 208,
+      "timestamp": 1788018415.5397658,
+      "prev_hash": "0ef8942d781f66ead2bb2006715e4205e57e23a18fa8915b9c8f177da712fadd",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x703344f3eeba4d9a912e8618",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6c7ddf341ade51ff96110897d596ebb0a603d385c80207fb595bfd4208e8bcad"
+    },
+    {
+      "index": 209,
+      "timestamp": 1788018426.557926,
+      "prev_hash": "6c7ddf341ade51ff96110897d596ebb0a603d385c80207fb595bfd4208e8bcad",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1f2a3ff4ec1d40b3b2cf549c",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 60.3,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7f49844a0184f1b166e8a4e550e5cb9088708d92ca468cb48fd556e6613b3c90"
+    },
+    {
+      "index": 210,
+      "timestamp": 1788018437.5812855,
+      "prev_hash": "7f49844a0184f1b166e8a4e550e5cb9088708d92ca468cb48fd556e6613b3c90",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xbe77c3f91a894c759b75a0cd",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4fc10181b63704646d09d9390b241aa952b3e84441527e503a89d4203f7b9f04"
+    },
+    {
+      "index": 211,
+      "timestamp": 1788018448.593244,
+      "prev_hash": "4fc10181b63704646d09d9390b241aa952b3e84441527e503a89d4203f7b9f04",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfa1aa153c17a44f6a41f70f7",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "1b5c07653ac334e18aa9bbb9eefc9d6b29933ab246cd1e9bffec6dcef3e4309c"
+    },
+    {
+      "index": 212,
+      "timestamp": 1788018459.6083992,
+      "prev_hash": "1b5c07653ac334e18aa9bbb9eefc9d6b29933ab246cd1e9bffec6dcef3e4309c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1cbbb384088c4503b2880d23",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "020e3da83fccae76d8875c80d3fa227cbde35f3f68d7f906b7857b495b4e907b"
+    },
+    {
+      "index": 213,
+      "timestamp": 1788018470.6252332,
+      "prev_hash": "020e3da83fccae76d8875c80d3fa227cbde35f3f68d7f906b7857b495b4e907b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf0c719e4f38a45a49e6cb9d0",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f2377538740130d381a6e43b6cc64d00041d13283af0829e7277786295768b26"
+    },
+    {
+      "index": 214,
+      "timestamp": 1788018481.642332,
+      "prev_hash": "f2377538740130d381a6e43b6cc64d00041d13283af0829e7277786295768b26",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x5f1733975e494225ae35cf22",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "eed751e8e2cee1045543c56e24bcf7856c599e4a65ed9406c75afdb9e03eead0"
+    },
+    {
+      "index": 215,
+      "timestamp": 1788018492.6598773,
+      "prev_hash": "eed751e8e2cee1045543c56e24bcf7856c599e4a65ed9406c75afdb9e03eead0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe09ec4d54eaf4cceba594b4d",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4240530a65d068fdaa2294b0c91e87c51f7e1d105c60cd1be08e1bd9a3c263ff"
+    },
+    {
+      "index": 216,
+      "timestamp": 1788018503.6786351,
+      "prev_hash": "4240530a65d068fdaa2294b0c91e87c51f7e1d105c60cd1be08e1bd9a3c263ff",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xf234c830671e4dfcb614f8fe",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "f32b7709a001a7cfc66c8d0413933b9d92c6415d6be7da0c510f9925cb62c938"
+    },
+    {
+      "index": 217,
+      "timestamp": 1788018514.6999726,
+      "prev_hash": "f32b7709a001a7cfc66c8d0413933b9d92c6415d6be7da0c510f9925cb62c938",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xcb4fb490905940f18d29986f",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 71.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a84c9065b1802262c14baa0a525fba14a409658508d01561bd2a0e89173bc08a"
+    },
+    {
+      "index": 218,
+      "timestamp": 1788018525.7217412,
+      "prev_hash": "a84c9065b1802262c14baa0a525fba14a409658508d01561bd2a0e89173bc08a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa542f330979f4159b32ada11",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 89.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "461ea83831f07c546a7c95119f09a9d851579f3be9b11eb19787b836a4432294"
+    },
+    {
+      "index": 219,
+      "timestamp": 1788018536.7435594,
+      "prev_hash": "461ea83831f07c546a7c95119f09a9d851579f3be9b11eb19787b836a4432294",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc927829fa83f4a2eb15c8a29",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "090fb53d84e685800b0d7c8bb1eebc9f889e5e52f29117bd0b15b359e7bec149"
+    },
+    {
+      "index": 220,
+      "timestamp": 1788018547.765412,
+      "prev_hash": "090fb53d84e685800b0d7c8bb1eebc9f889e5e52f29117bd0b15b359e7bec149",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3044d7b9e2634cd08989c773",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "e3db467fd53d3d8fbeb6857aedd66391e2bbdb0ce136bb36c66169322011ca09"
+    },
+    {
+      "index": 221,
+      "timestamp": 1788018558.7869112,
+      "prev_hash": "e3db467fd53d3d8fbeb6857aedd66391e2bbdb0ce136bb36c66169322011ca09",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x90cf3adbcc66454984c623a6",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8c54613c43cf8b18637192a1a338e2150fc76b7f3ea60edf816070d1053bf0f2"
+    },
+    {
+      "index": 222,
+      "timestamp": 1788018569.8077238,
+      "prev_hash": "8c54613c43cf8b18637192a1a338e2150fc76b7f3ea60edf816070d1053bf0f2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x76390eb43ccb462399634e01",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c825536bac89a6ca083cb8d8748e262a4231a9d4dea4927d3297915148613929"
+    },
+    {
+      "index": 223,
+      "timestamp": 1788018580.824893,
+      "prev_hash": "c825536bac89a6ca083cb8d8748e262a4231a9d4dea4927d3297915148613929",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x93c0ce3a85b74ea09f6957be",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "cf4d145597be2c953417330c0a0f571d9bd1127d09328c8fde3b29803ef03e15"
+    },
+    {
+      "index": 224,
+      "timestamp": 1788018591.8452642,
+      "prev_hash": "cf4d145597be2c953417330c0a0f571d9bd1127d09328c8fde3b29803ef03e15",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x5126530a0e60483c91626356",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "fc07a030a5c671b2e7b0a16c5f6d1c6521a6959d9e2452de954b98a64274b4f3"
+    },
+    {
+      "index": 225,
+      "timestamp": 1788018602.8676894,
+      "prev_hash": "fc07a030a5c671b2e7b0a16c5f6d1c6521a6959d9e2452de954b98a64274b4f3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe81510ed8f5a4759b33201e0",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 81.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "d5a4b8c2cc63da61cdf3dd75502d2a6849a8653f5919bea927da443af22aa9f0"
+    },
+    {
+      "index": 226,
+      "timestamp": 1788018613.891136,
+      "prev_hash": "d5a4b8c2cc63da61cdf3dd75502d2a6849a8653f5919bea927da443af22aa9f0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb3be96c0da954f13ae5bf26f",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 98.1,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "3a992826f5d26388c78bed6ded5608d2506f91dbe52c4ca07ed5ad895bccf360"
+    },
+    {
+      "index": 227,
+      "timestamp": 1788018624.9121926,
+      "prev_hash": "3a992826f5d26388c78bed6ded5608d2506f91dbe52c4ca07ed5ad895bccf360",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x245dfb9497c1460aa08cd8f6",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 59.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "2fa866414e4fb95c146d5138b3930bbc9d5695a7ec3b243f49f1c86d05704be1"
+    },
+    {
+      "index": 228,
+      "timestamp": 1788018635.9322283,
+      "prev_hash": "2fa866414e4fb95c146d5138b3930bbc9d5695a7ec3b243f49f1c86d05704be1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x2242ce3e101b4f3fa64e7241",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "1c082d575f54d64ea0c917dc7e5b51227c6a50349e80cc1a1ae7e6abe11297a1"
+    },
+    {
+      "index": 229,
+      "timestamp": 1788018646.9532301,
+      "prev_hash": "1c082d575f54d64ea0c917dc7e5b51227c6a50349e80cc1a1ae7e6abe11297a1",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8da7364a72354da580c434f0",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 96.6,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0683cac956a20104dd878b9af09d62f9a3df4e5b5d7ae923d4d5f186db3d772e"
+    },
+    {
+      "index": 230,
+      "timestamp": 1788018657.9728935,
+      "prev_hash": "0683cac956a20104dd878b9af09d62f9a3df4e5b5d7ae923d4d5f186db3d772e",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x195af3795362429f936dd07d",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8c6d915f22fb97b9eb196315aa49d9c1a5a6b67d0066808e9862db62ea7bb1c9"
+    },
+    {
+      "index": 231,
+      "timestamp": 1788018668.9978173,
+      "prev_hash": "8c6d915f22fb97b9eb196315aa49d9c1a5a6b67d0066808e9862db62ea7bb1c9",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x689335bf3bb64ffb909d184d",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "39df016a02894e10812557263245df324ce916c50fc29d5f434fda68641eeda0"
+    },
+    {
+      "index": 232,
+      "timestamp": 1788018680.0234187,
+      "prev_hash": "39df016a02894e10812557263245df324ce916c50fc29d5f434fda68641eeda0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1320ac8124894fe38ab1989f",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "bf73177448d509d7aaf85f4b2462b757b434f31dab9f31b1aa22107a5b2d1217"
+    },
+    {
+      "index": 233,
+      "timestamp": 1788018691.043453,
+      "prev_hash": "bf73177448d509d7aaf85f4b2462b757b434f31dab9f31b1aa22107a5b2d1217",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x90c828d69cd74bbea52794a8",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "4995aeba9754adf2a971ec938f62a5d133a587f7d083dc1058e1a20841ff263f"
+    },
+    {
+      "index": 234,
+      "timestamp": 1788018702.065391,
+      "prev_hash": "4995aeba9754adf2a971ec938f62a5d133a587f7d083dc1058e1a20841ff263f",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe94d232fc6f4405c84516717",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 99.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "b5f9aba5254aff4ac252e231158b2c2df48d35c27c435a4d711cbe0c4120d620"
+    },
+    {
+      "index": 235,
+      "timestamp": 1788018713.0851054,
+      "prev_hash": "b5f9aba5254aff4ac252e231158b2c2df48d35c27c435a4d711cbe0c4120d620",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x126fe7f1e7314a33bf089a4f",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 94.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "704402d47aa986e5248ea7d14fbff1267152028282aa9f1220b48d798d68a053"
+    },
+    {
+      "index": 236,
+      "timestamp": 1788018724.1053717,
+      "prev_hash": "704402d47aa986e5248ea7d14fbff1267152028282aa9f1220b48d798d68a053",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xfce503dd6a8a44d58cfc2997",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "383eeb4a5503bd82c2a02100a0a7261c456087be595c36a339ac83e1065702a5"
+    },
+    {
+      "index": 237,
+      "timestamp": 1788018735.1263764,
+      "prev_hash": "383eeb4a5503bd82c2a02100a0a7261c456087be595c36a339ac83e1065702a5",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x0fafd9483d5f4e80b8b9e0ac",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.7,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "61b79aca5f35ed385b473e4197a332bdf50b22fe15a8c2ac50990143a090ab19"
+    },
+    {
+      "index": 238,
+      "timestamp": 1788018746.151053,
+      "prev_hash": "61b79aca5f35ed385b473e4197a332bdf50b22fe15a8c2ac50990143a090ab19",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x425ee6a4463640fba6ab017a",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "be003e845ae803f098f377cffb55280651788d06c6d2ed922b4fb7bd261cbd50"
+    },
+    {
+      "index": 239,
+      "timestamp": 1788018757.1725621,
+      "prev_hash": "be003e845ae803f098f377cffb55280651788d06c6d2ed922b4fb7bd261cbd50",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xca67cf516aa84c4581b80327",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "823a257275bf9b99d3539648263ca82acd81ca805d96054a7bebcf74a2923579"
+    },
+    {
+      "index": 240,
+      "timestamp": 1788018768.1939852,
+      "prev_hash": "823a257275bf9b99d3539648263ca82acd81ca805d96054a7bebcf74a2923579",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x741ea6024b1b49a6946047d7",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9d747ef708906322e6759228a1802ea795a97f6018293c88ba2671abecbe181a"
+    },
+    {
+      "index": 241,
+      "timestamp": 1788018779.212103,
+      "prev_hash": "9d747ef708906322e6759228a1802ea795a97f6018293c88ba2671abecbe181a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x16e0d08817fb46f29dfc4b0a",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 76.3,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "94e16bf6157231427c2c931338404ed022e43fbe7252f40c8c56dee2bdb82d02"
+    },
+    {
+      "index": 242,
+      "timestamp": 1788018790.2297177,
+      "prev_hash": "94e16bf6157231427c2c931338404ed022e43fbe7252f40c8c56dee2bdb82d02",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xd8de5d1d6cbe4e7a9c0775a6",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "42cda880a979bf922d83566ef71cf775c33faa094014158da4eff7dd1a1ccf28"
+    },
+    {
+      "index": 243,
+      "timestamp": 1788018801.2600863,
+      "prev_hash": "42cda880a979bf922d83566ef71cf775c33faa094014158da4eff7dd1a1ccf28",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1affd3f19c9546e5b876aa36",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 98.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "5a2409b882871b395626bcc67dcfb558abf18352b02450516c9a60af207483ad"
+    },
+    {
+      "index": 244,
+      "timestamp": 1788018812.2826684,
+      "prev_hash": "5a2409b882871b395626bcc67dcfb558abf18352b02450516c9a60af207483ad",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9e78d95546454be59d4c6816",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "fd408d12b014d88d7d49a75ba5ef7d97eeaa55cb9a0f826463cfeca190079ab3"
+    },
+    {
+      "index": 245,
+      "timestamp": 1788018823.3019893,
+      "prev_hash": "fd408d12b014d88d7d49a75ba5ef7d97eeaa55cb9a0f826463cfeca190079ab3",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xe9b4dda4a2c04280899fafc6",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 99.9,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "e61d5e1d5b63bb39a57a4a1da925c76a886897485037653591b004702a8e93a2"
+    },
+    {
+      "index": 246,
+      "timestamp": 1788018834.3221743,
+      "prev_hash": "e61d5e1d5b63bb39a57a4a1da925c76a886897485037653591b004702a8e93a2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xec421466a8514fa4a46f91a2",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "c9f839c571b73bafd5aaff0bed3fab176abbf8cb0161e221d8138e3be189097a"
+    },
+    {
+      "index": 247,
+      "timestamp": 1788018845.3408487,
+      "prev_hash": "c9f839c571b73bafd5aaff0bed3fab176abbf8cb0161e221d8138e3be189097a",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xa2006a7b3eff464c8abcf500",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7184733feff7536d9ea65db3ba1b185646f0001f4cea8f2764a2ca2500d662dc"
+    },
+    {
+      "index": 248,
+      "timestamp": 1788018856.3668745,
+      "prev_hash": "7184733feff7536d9ea65db3ba1b185646f0001f4cea8f2764a2ca2500d662dc",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x5b371d05bb0e4760847077ba",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "30aa1b8f9e7d00075f888102c29754a2befa245e8caf1b04313d622c322cbbdb"
+    },
+    {
+      "index": 249,
+      "timestamp": 1788018867.3867917,
+      "prev_hash": "30aa1b8f9e7d00075f888102c29754a2befa245e8caf1b04313d622c322cbbdb",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xc6ca17fb411448bbb14e6736",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 61.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "7925912cf0c257efc9aa45d667322ada7a9bbc1e169f3147264314bf53a3df8d"
+    },
+    {
+      "index": 250,
+      "timestamp": 1788018878.4175224,
+      "prev_hash": "7925912cf0c257efc9aa45d667322ada7a9bbc1e169f3147264314bf53a3df8d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xcbf16dff597a4a1da5e7753f",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 45.1,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9f044a02167ec8228830edfba397c794e05ba21f0ee196bc8d624a009d5f8117"
+    },
+    {
+      "index": 251,
+      "timestamp": 1788018889.4375715,
+      "prev_hash": "9f044a02167ec8228830edfba397c794e05ba21f0ee196bc8d624a009d5f8117",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x3751b985aa1c445896eff9b3",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 99.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "92f65f393f0e4f1643a8b7b44e38442976c728f36a6f357e880e50ead9efb6a2"
+    },
+    {
+      "index": 252,
+      "timestamp": 1788018900.4585276,
+      "prev_hash": "92f65f393f0e4f1643a8b7b44e38442976c728f36a6f357e880e50ead9efb6a2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xdb1ff196be1b44e7a4926e0d",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "9bb56b8f01586d7ad9b6d717575bebf5f83f0418381ac6a22571bf8569e109b0"
+    },
+    {
+      "index": 253,
+      "timestamp": 1788018911.482868,
+      "prev_hash": "9bb56b8f01586d7ad9b6d717575bebf5f83f0418381ac6a22571bf8569e109b0",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x43c517ea2a604a75855c22f1",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 31.3,
+        "risk_category": "MODERATE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "6a442284dbbc22cf7c08cdbdca42b021a46e2512947b5f5798d6e04d86b7beb6"
+    },
+    {
+      "index": 254,
+      "timestamp": 1788018922.504866,
+      "prev_hash": "6a442284dbbc22cf7c08cdbdca42b021a46e2512947b5f5798d6e04d86b7beb6",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x74346d84fe6e4f759b3c34af",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "429b290e0b158972de654316879c9159a66382f0acbc8be25eba8eeffe9daa1d"
+    },
+    {
+      "index": 255,
+      "timestamp": 1788018933.5260313,
+      "prev_hash": "429b290e0b158972de654316879c9159a66382f0acbc8be25eba8eeffe9daa1d",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xb83a6ea1d73d4a1ebba11f30",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "8e3f7be98d8f0b7b9aca79bd52b47e637059b46bea8a1f9507d2f44cdf460d60"
+    },
+    {
+      "index": 256,
+      "timestamp": 1788018944.5473983,
+      "prev_hash": "8e3f7be98d8f0b7b9aca79bd52b47e637059b46bea8a1f9507d2f44cdf460d60",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x1327785ecc7349dc82a87683",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "290a7c8fa978bf9b7695b186c8c5543dda9156220bd2b0c8d9538f3c91c9b272"
+    },
+    {
+      "index": 257,
+      "timestamp": 1788018955.570868,
+      "prev_hash": "290a7c8fa978bf9b7695b186c8c5543dda9156220bd2b0c8d9538f3c91c9b272",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8bf92c5f868042cf86c942a3",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 65.7,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "fe49b0e37265227be31b68dfd4c979967b6f3f04c27a662711611d801e65340b"
+    },
+    {
+      "index": 258,
+      "timestamp": 1788018966.5990088,
+      "prev_hash": "fe49b0e37265227be31b68dfd4c979967b6f3f04c27a662711611d801e65340b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x72b88d5099c841b9bd970ef8",
+        "region": "Patna, Bihar",
+        "hazard": "flood",
+        "risk_score": 82.8,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "0a96955dd8ed15a7327176bcbd1747b2c142eb6fa0aab49f5d9532424b7c6ae2"
+    },
+    {
+      "index": 259,
+      "timestamp": 1788018977.6220965,
+      "prev_hash": "0a96955dd8ed15a7327176bcbd1747b2c142eb6fa0aab49f5d9532424b7c6ae2",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x9d292d8a62094ef694369c02",
+        "region": "Mangaluru, Karnataka",
+        "hazard": "flood",
+        "risk_score": 100.0,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "27b3e2795f72967e413ffb0b89b392e5caad10940a19fe68f58ab458ded34563"
+    },
+    {
+      "index": 260,
+      "timestamp": 1788018988.645945,
+      "prev_hash": "27b3e2795f72967e413ffb0b89b392e5caad10940a19fe68f58ab458ded34563",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xaa2f6d12466843bf9364ab3e",
+        "region": "Puri, Odisha",
+        "hazard": "cyclone",
+        "risk_score": 89.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "98ccae3be2c38c413f72506f2fce4e96569b491693ac50c7637fb7961197d522"
+    },
+    {
+      "index": 261,
+      "timestamp": 1788018999.6652954,
+      "prev_hash": "98ccae3be2c38c413f72506f2fce4e96569b491693ac50c7637fb7961197d522",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x8811187548c44f7e88d94cf7",
+        "region": "Guwahati, Assam",
+        "hazard": "flood",
+        "risk_score": 72.8,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "a081fb4af8c463db5248ef410715dfe8fc80cc7ad13daea19292fbf6fad2be11"
+    },
+    {
+      "index": 262,
+      "timestamp": 1788019010.6882186,
+      "prev_hash": "a081fb4af8c463db5248ef410715dfe8fc80cc7ad13daea19292fbf6fad2be11",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xeccf532895f344098dbfbeb4",
+        "region": "Bhuj, Gujarat",
+        "hazard": "earthquake",
+        "risk_score": 51.6,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "99b757146ca78707c549ede298587c8d9095627173d7e20a1506e8df6a5c791c"
+    },
+    {
+      "index": 263,
+      "timestamp": 1788019021.7167428,
+      "prev_hash": "99b757146ca78707c549ede298587c8d9095627173d7e20a1506e8df6a5c791c",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x723a36d97616409586504281",
+        "region": "Port Blair, A&N",
+        "hazard": "earthquake",
+        "risk_score": 68.0,
+        "risk_category": "HIGH",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "ea9c8666d853d6c28f4123f04c85a80212bae2b6fd92b514d362640316c3b62b"
+    },
+    {
+      "index": 264,
+      "timestamp": 1788019032.7411516,
+      "prev_hash": "ea9c8666d853d6c28f4123f04c85a80212bae2b6fd92b514d362640316c3b62b",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0x465b8f73d98e4ffab7d2ff44",
+        "region": "Chennai, Tamil Nadu",
+        "hazard": "cyclone",
+        "risk_score": 12.6,
+        "risk_category": "LOW",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "e8e1801d184e0690bd10218cf577a69960b3da68821d6142d113b7414de5aa26"
+    },
+    {
+      "index": 265,
+      "timestamp": 1788019043.7647538,
+      "prev_hash": "e8e1801d184e0690bd10218cf577a69960b3da68821d6142d113b7414de5aa26",
+      "tx": {
+        "type": "ASSESS",
+        "assessment_id": "0xd518939ec6d04226ba1b7bd8",
+        "region": "Srinagar, J&K",
+        "hazard": "earthquake",
+        "risk_score": 80.2,
+        "risk_category": "SEVERE",
+        "decision": "risk below HIGH threshold \u2014 no automatic disbursal"
+      },
+      "hash": "808e2c986c485cb542b0b996cd54c6fec5e1779db97a6b2b1b5e88795cd9ccb4"
+    }
+  ]
+}

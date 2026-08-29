@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NDMA Relief Command — Smart Fund Allocation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="mark"></div>
+      <div>
+        <h1>Relief Command</h1>
+        <p>Multi-disaster risk estimation · smart fund allocation</p>
+      </div>
+    </div>
+    <div class="status-row">
+      <div class="chip" id="engineChip">engine —</div>
+      <div class="chip ok" id="chainChip">chain —</div>
+      <div class="chip" id="clock">—</div>
+    </div>
+  </header>
+
+  <section class="objectives">
+    <article>
+      <span>01</span>
+      <strong>Real-Time Monitoring</strong>
+      <em>Watchlist sensors polled continuously</em>
+    </article>
+    <article>
+      <span>02</span>
+      <strong>Automated Fund Disbursal</strong>
+      <em>Release only when risk is HIGH or SEVERE</em>
+    </article>
+    <article>
+      <span>03</span>
+      <strong>Smart Contract Execution</strong>
+      <em>ReliefFund.sol rules, oracle-gated</em>
+    </article>
+    <article>
+      <span>04</span>
+      <strong>Transparency</strong>
+      <em>Hash-linked ledger, publicly verifiable</em>
+    </article>
+  </section>
+
+  <main class="layout">
+    <section class="panel map-panel">
+      <div class="panel-head">
+        <h2>Hazard watch map</h2>
+        <span class="hint">Click a site to prefill assessment</span>
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <aside class="side">
+      <section class="panel vault">
+        <div class="panel-head">
+          <h2>Relief treasury</h2>
+          <span class="mono" id="contractAddr">0xRELIEF-FUND-TREASURY</span>
+        </div>
+        <div class="vault-amt" id="treasuryAmt">₹ —</div>
+          <canvas id="treasuryChart" height="80"></canvas>
+        <div class="bar"><i id="treasuryBar"></i></div>
+        <dl class="stats">
+          <div><dt>Disbursed</dt><dd id="disbursedAmt">—</dd></div>
+          <div><dt>Payouts</dt><dd id="payoutCount">—</dd></div>
+          <div><dt>HIGH ≥</dt><dd>50</dd></div>
+          <div><dt>SEVERE ≥</dt><dd>75</dd></div>
+        </dl>
+        <form id="depositForm" class="deposit">
+          <input type="number" min="100000" step="100000" value="5000000" id="depositAmt" />
+          <button type="submit">Deposit to contract</button>
+        </form>
+      </section>
+
+      <section class="panel assess">
+        <div class="panel-head">
+          <h2>Run assessment</h2>
+        </div>
+        <form id="assessForm">
+          <label>Region name
+            <input name="region" value="Mangaluru, Karnataka" required />
+          </label>
+          <div class="split">
+            <label>Latitude <input name="lat" type="number" step="0.0001" value="12.9141" /></label>
+            <label>Longitude <input name="lon" type="number" step="0.0001" value="74.8560" /></label>
+          </div>
+          <label>Hazard
+            <select name="hazard">
+              <option value="multi">All hazards (combined)</option>
+              <option value="flood">Flood</option>
+              <option value="cyclone">Cyclone</option>
+              <option value="earthquake">Earthquake</option>
+            </select>
+          </label>
+          <div class="split rain">
+            <label>Jun mm <input name="JUN" type="number" value="320" /></label>
+            <label>Jul mm <input name="JUL" type="number" value="510" /></label>
+            <label>Aug mm <input name="AUG" type="number" value="280" /></label>
+          </div>
+          <div class="split">
+            <label>EQ region
+              <select name="eq_region" id="eqRegion"></select>
+            </label>
+            <label>Month
+              <input name="month" type="number" min="1" max="12" value="8" />
+            </label>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="auto" checked />
+            Auto-disburse when HIGH / SEVERE
+          </label>
+          <button type="submit" class="primary">Execute oracle call</button>
+        </form>
+        <div id="lastResult" class="result empty">Awaiting first assessment</div>
+      </section>
+    </aside>
+  </main>
+
+  <section class="bottom">
+    <div class="panel feed">
+      <div class="panel-head"><h2>Live operations feed</h2></div>
+      <ol id="feed"></ol>
+    </div>
+    <div class="panel ledger">
+      <div class="panel-head">
+        <h2>Immutable ledger</h2>
+        <button type="button" id="verifyBtn" class="ghost">Verify chain</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Type</th>
+              <th>Region / note</th>
+              <th>Risk</th>
+              <th>Amount</th>
+              <th>Hash</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="contract-src">
+    <summary>Smart contract source — ReliefFund.sol</summary>
+    <pre id="solSrc"></pre>
+  </details>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="/static/charts.js"></script>
+</body>
+</html>
