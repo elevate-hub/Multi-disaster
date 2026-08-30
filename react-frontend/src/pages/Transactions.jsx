@@ -4,9 +4,9 @@ import { getTransactions } from '../services/apiService';
 import { useData } from '../hooks/useContext';
 import TransactionTable from '../components/TransactionTable';
 import Navigation from '../components/Navigation';
-  const { updateTransactions } = useData();
 
 export default function Transactions() {
+  const { updateTransactions } = useData();
   const [rows, setRows] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -15,7 +15,7 @@ export default function Transactions() {
     setLoading(true);
     try {
       const res = await getTransactions();
-      setData(res.data || []);
+      setRows(res.data || []);
       updateTransactions(res.data || []);
     } catch (err) {
       setError('Failed to load transactions');
@@ -28,7 +28,7 @@ export default function Transactions() {
     loadTransactions();
   }, [updateTransactions]);
 
-  if (loading && data.length === 0) {
+  if (loading && rows.length === 0) {
     return (
       <Box sx={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
         <CircularProgress />
@@ -53,7 +53,7 @@ export default function Transactions() {
 
         {error && <Alert severity="error" sx={{ mb: 2 }}>{error}</Alert>}
 
-        <TransactionTable transactions={data} loading={false} />
+        <TransactionTable transactions={rows} loading={false} />
       </Container>
     </Box>
   );

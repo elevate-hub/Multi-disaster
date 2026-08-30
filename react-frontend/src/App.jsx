@@ -38,9 +38,9 @@ const theme = createTheme({
 });
 
 function AppRoutes() {
-  const { account } = useAuth();
+  const { role } = useAuth();
 
-  if (!account) {
+  if (!role) {
     return <LoginPage />;
   }
 

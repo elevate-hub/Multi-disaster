@@ -44,7 +44,7 @@ export default function AlertBanner({ alerts = [] }) {
             >
               <Stack spacing={0.5}>
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                  <strong>{alert.region}</strong>
+                  <strong>{alert.region || 'Unknown region'}</strong>
                   <Chip
                     size="small"
                     label={`Severity ${alert.severity}/5`}
@@ -53,7 +53,7 @@ export default function AlertBanner({ alerts = [] }) {
                   />
                 </Box>
                 <Typography variant="caption" sx={{ display: 'block' }}>
-                  {alert.message}
+                  {alert.message || alert.category || 'Event received'}
                 </Typography>
                 <Typography variant="caption" sx={{ color: 'rgba(255,255,255,0.7)' }}>
                   {new Date(alert.timestamp).toLocaleString('en-IN')}

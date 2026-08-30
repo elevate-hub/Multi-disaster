@@ -8,7 +8,6 @@ import {
   Drawer,
   List,
   ListItem,
-  ListItemIcon,
   ListItemText,
   IconButton,
   Stack,
@@ -71,7 +70,6 @@ export default function Navigation() {
               color="error"
               variant="outlined"
               size="small"
-              startIcon={<LogoutIcon />}
               onClick={handleDisconnect}
             >
               Disconnect

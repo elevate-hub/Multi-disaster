@@ -69,15 +69,19 @@ export default function Dashboard() {
     // Setup event stream
     const unsubscribe = setupEventStream((event) => {
       if (event.kind === 'disbursal' || event.kind === 'monitor') {
+        const region = event.region || event.site?.name || event.risk?.detail?.region || event.location?.region || 'Unknown region';
+        const message = event.risk?.advice || event.risk?.detail?.advice || event.decision?.reason || event.category || 'Event received';
         addAlert({
           id: Date.now(),
-          region: event.region || 'Unknown',
+          region,
           severity: Math.ceil((event.score || 50) / 20),
-          message: `Risk alert for ${event.region}`,
+          score: event.score || event.risk?.risk_score || null,
+          category: event.category || event.risk?.risk_category || event.risk?.detail?.risk_category || null,
+          message,
           timestamp: new Date().toISOString(),
           type: event.kind,
         });
-        setTxns((current) => [{ region: event.region, amount: event.amount, status: 'confirmed' }, ...current].slice(0, 10));
+        setTxns((current) => [{ region, amount: event.amount, status: 'confirmed' }, ...current].slice(0, 10));
       }
     });
 

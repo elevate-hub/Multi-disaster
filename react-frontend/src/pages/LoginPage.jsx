@@ -6,7 +6,7 @@ import { connectWallet } from '../services/web3Service';
 
 export default function LoginPage() {
   const navigate = useNavigate();
-  const { connect, account, loading, error: authError } = useAuth();
+  const { connect, continueAsCitizen, role, loading, error: authError } = useAuth();
   const [error, setError] = useState(authError || '');
 
   const handleConnect = async () => {
@@ -21,10 +21,15 @@ export default function LoginPage() {
   };
 
   useEffect(() => {
-    if (account) {
+    if (role) {
       navigate('/dashboard');
     }
-  }, [account, navigate]);
+  }, [role, navigate]);
+
+  const handleContinueAsCitizen = () => {
+    continueAsCitizen();
+    navigate('/dashboard');
+  };
 
   return (
     <Box
@@ -66,7 +71,7 @@ export default function LoginPage() {
               {error && <Alert severity="error">{error}</Alert>}
 
               <Typography color="text.secondary" sx={{ textAlign: 'center', py: 2 }}>
-                Connect your MetaMask wallet to access the dashboard. Your role will be determined based on the blockchain registry.
+                Connect a wallet for blockchain features, or continue without one with Citizen access.
               </Typography>
 
               <Button
@@ -84,6 +89,10 @@ export default function LoginPage() {
                 }}
               >
                 {loading ? 'Connecting...' : 'Connect MetaMask Wallet'}
+              </Button>
+
+              <Button variant="text" fullWidth onClick={handleContinueAsCitizen} disabled={loading}>
+                Continue Without MetaMask
               </Button>
 
               <Typography variant="caption" color="text.secondary" sx={{ textAlign: 'center', pt: 2 }}>

@@ -34,6 +34,13 @@ export function AuthProvider({ children }) {
     setError('');
   }, []);
 
+  const continueAsCitizen = useCallback(() => {
+    setAccount(null);
+    setRole('Citizen');
+    setIsConnected(true);
+    setError('');
+  }, []);
+
   return (
     <AuthContext.Provider
       value={{
@@ -43,6 +50,7 @@ export function AuthProvider({ children }) {
         loading,
         error,
         connect,
+        continueAsCitizen,
         disconnect,
       }}
     >

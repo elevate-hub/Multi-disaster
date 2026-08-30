@@ -10,6 +10,12 @@ const apiClient = axios.create({
   },
 });
 
+const getEventRegion = (event) =>
+  event?.region || event?.site?.name || event?.risk?.detail?.region || event?.location?.region || 'Unknown region';
+
+const getEventMessage = (event) =>
+  event?.risk?.advice || event?.risk?.detail?.advice || event?.decision?.reason || event?.category || 'Event received';
+
 // Response interceptor
 apiClient.interceptors.response.use(
   (response) => response,
@@ -116,10 +122,10 @@ export const getTransactions = async () => {
       data: ledger.map((block, idx) => ({
         id: idx,
         hash: block.hash || block.tx_hash || '',
-        region: block.region || 'N/A',
-        hazard: block.hazard || block.type,
-        amount: block.amount || 0,
-        status: 'confirmed',
+        region: block.region || block.tx?.region || 'N/A',
+        hazard: block.hazard || block.tx?.hazard || block.tx?.type,
+        amount: block.amount ?? block.tx?.amount ?? 0,
+        status: block.tx?.type === 'ASSESS' ? 'assessed' : 'confirmed',
         confirmations: Number(block.confirmations || 0),
         timestamp: block.timestamp ? new Date(block.timestamp * 1000).toISOString() : null,
       })),
@@ -184,10 +190,10 @@ export const getRecentTransactions = async () => {
     return {
       data: ledger.slice(-10).map((block, idx) => ({
         id: idx,
-        region: block.region || 'N/A',
-        hazard: block.hazard || block.type,
-        amount: block.amount || 0,
-        status: 'confirmed',
+        region: block.region || block.tx?.region || 'N/A',
+        hazard: block.hazard || block.tx?.hazard || block.tx?.type,
+        amount: block.amount ?? block.tx?.amount ?? 0,
+        status: block.tx?.type === 'ASSESS' ? 'assessed' : 'confirmed',
         timestamp: new Date().toISOString(),
       })),
     };
@@ -210,9 +216,11 @@ export const getAlerts = async () => {
         .slice(0, 10)
         .map((evt, idx) => ({
           id: idx,
-          region: evt.region || 'Unknown',
+          region: getEventRegion(evt),
           severity: evt.score ? Math.ceil(evt.score / 20) : 2,
-          message: `Risk alert for ${evt.region}`,
+          score: evt.score ?? evt.risk?.risk_score ?? null,
+          category: evt.category || evt.risk?.risk_category || evt.risk?.detail?.risk_category || null,
+          message: getEventMessage(evt),
           timestamp: new Date(evt.ts * 1000).toISOString(),
           type: evt.kind,
         })),
